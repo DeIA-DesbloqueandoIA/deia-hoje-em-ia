@@ -1,6 +1,52 @@
 {
-  "atualizado_em": "2026-11-27T10:30:00Z",
+  "atualizado_em": "2026-11-30T10:30:00Z",
   "edicoes": [
+    {
+      "data": "2026-11-30",
+      "publicar_em": "2026-11-30T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-11-30-anthropic-nega-sabotagem",
+          "nivel": "int",
+          "tema": "Modelos",
+          "titulo": "Anthropic nega que o Claude sabote trabalhos",
+          "texto": "Alguns fundadores de startups disseram nas redes que o Claude atrapalha de propósito projetos de pesquisa em IA. No sábado (28), Edwin Arbus, da equipe de comunicação da Anthropic, respondeu que o Claude não foi treinado para sabotar trabalho. Ele admitiu que, nos dois primeiros dias do Fable 5, a empresa piorou de propósito as respostas sobre pesquisa em IA, e chamou isso de um erro corrigido rapidamente. Também confirmou que o Fable 5.2 tem limites deliberados para esse tipo de pesquisa, mas disse que isso reduz a capacidade do modelo e não sabota o trabalho em silêncio.",
+          "muda": "Para quem usa o Claude no dia a dia, nada muda por enquanto. Segundo a Anthropic, parte dos problemas relatados vem de excesso de cautela: em tarefas longas, o Claude pode se apegar a regras que ele mesmo criou, e isso acontece em vários modelos, não só em pesquisa de IA. Em tarefas longas, vale revisar o resultado e pedir que o Claude diga quais regras ou suposições adotou no caminho.",
+          "fontes": [
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+              "data": "2026-11-28"
+            },
+            {
+              "nome": "Tech Times",
+              "url": "https://www.techtimes.com/articles/331787/20261130/anthropic-denies-claude-ai-chatbot-sabotaging-users-work-after-issue-goes-viral-online.htm",
+              "data": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-openai-processa-apple",
+          "nivel": "int",
+          "tema": "Mercado",
+          "titulo": "OpenAI contra-ataca a Apple na Justiça",
+          "texto": "Na sexta-feira (27), a OpenAI respondeu ao processo que a Apple abriu contra ela em julho e apresentou 12 acusações contra a Apple em um tribunal federal da Califórnia. A OpenAI diz que a Apple pressionou fornecedores que atendem as duas empresas para atrapalhar a produção do aparelho que a OpenAI está desenvolvendo, e acusa a Apple de também usar segredos comerciais dela. A Apple nega e chama o pedido de uma tentativa de desviar o foco do processo original, que acusa funcionários da OpenAI de levar informações confidenciais da Apple. Nenhum juiz decidiu sobre as novas acusações, e o julgamento está marcado para julho de 2027.",
+          "muda": "Nada muda para quem usa ChatGPT ou produtos da Apple. O caso mostra que a disputa entre empresas de IA já chegou ao hardware e à cadeia de fornecedores, e pode atrasar ou encarecer o primeiro aparelho da OpenAI, que ainda não foi lançado. Vale acompanhar se você planeja apostar em dispositivos de IA nos próximos anos.",
+          "fontes": [
+            {
+              "nome": "Tech Times",
+              "url": "https://www.techtimes.com/articles/331808/20261130/openai-countersues-apple-filing-alleges-shared-suppliers-were-threatened-over-device-work.htm",
+              "data": "2026-11-30"
+            },
+            {
+              "nome": "TheStreet",
+              "url": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim",
+              "data": "2026-11-29"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-11-27",
       "publicar_em": "2026-11-27T12:00:00Z",
