@@ -1,6 +1,84 @@
 {
-  "atualizado_em": "2026-11-30T10:30:00Z",
+  "atualizado_em": "2026-12-01T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-01",
+      "publicar_em": "2026-12-01T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-01-anthropic-adia-modelo",
+          "nivel": "int",
+          "tema": "Modelos",
+          "titulo": "Anthropic adia o treino do próximo modelo",
+          "texto": "Na segunda-feira (30), Dario Amodei, presidente da Anthropic, anunciou que o pré-treino do próximo modelo da empresa foi adiado em pelo menos seis semanas, de novembro para janeiro. Segundo ele, o tempo extra serve para reforçar a segurança dos arquivos do modelo e a qualidade do alinhamento, e o adiamento não veio de nenhum incidente específico. Mais de 100 pessoas da área técnica foram transferidas para trabalhos de segurança. Amodei também defendeu leis que obriguem um período de espera de 60 a 90 dias antes de novos modelos de ponta serem usados para acelerar a própria pesquisa em IA.",
+          "muda": "Para quem usa o Claude hoje, nada muda: os modelos atuais continuam disponíveis. O que muda é o calendário, já que um modelo novo da Anthropic deve demorar mais para chegar. Se você planeja projetos contando com um salto de capacidade em breve, vale trabalhar com o que já existe.",
+          "fontes": [
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+              "data": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-google-historico-sem-treino",
+          "nivel": "ini",
+          "tema": "Segurança",
+          "titulo": "Google deixa você tirar suas buscas do treino da IA",
+          "texto": "O Google anunciou na segunda-feira (30) uma nova opção de privacidade. Com ela, você pode manter o histórico de pesquisas ligado e, mesmo assim, impedir que suas atividades futuras na Busca, no Maps e no Shopping sejam usadas para treinar os modelos de IA do Google. A opção vale só para o que você fizer daqui para frente e vai chegar a todos os países aos poucos, nos próximos meses.",
+          "para_quem": "Para quem usa a Busca do Google com a conta logada e quer manter o histórico sem alimentar o treino da IA da empresa.",
+          "como_usar": "Quando a opção chegar à sua conta, abra a página de histórico de serviços da Busca (myactivity.google.com/search-services/settings) e desative o uso das atividades futuras para treino de modelos. O histórico continua salvo para você.",
+          "fontes": [
+            {
+              "nome": "Blog do Google",
+              "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+              "data": "2026-11-30"
+            },
+            {
+              "nome": "MacRumors",
+              "url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/",
+              "data": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-siri-noticias-parceiros",
+          "nivel": "ini",
+          "tema": "Ferramentas",
+          "titulo": "Siri passa a responder com notícias de grandes jornais",
+          "texto": "A Apple anunciou na segunda-feira (30) parcerias com veículos de imprensa como Associated Press, BBC, CNN, The Guardian e The Washington Post. Com isso, as respostas da Siri com IA passam a trazer conteúdo jornalístico com link para a fonte. A Siri com IA está em versão de testes, funciona em português e em outros cinco idiomas a partir do iOS 27.2, e não está disponível para menores de 13 anos nem em iPhones na União Europeia.",
+          "muda": "Para quem tem iPhone com o iOS 27.2 e usa a Siri em português, as perguntas sobre atualidades devem vir com a fonte da notícia, o que facilita conferir a informação. A Apple não citou nenhum veículo brasileiro entre os parceiros, então as notícias tendem a vir de jornais estrangeiros. Vale clicar no link antes de repassar a informação.",
+          "fontes": [
+            {
+              "nome": "Apple Newsroom",
+              "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+              "data": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-aws-quick-docs",
+          "nivel": "int",
+          "tema": "Ferramentas",
+          "titulo": "Amazon lança editor de textos, planilhas e slides com IA",
+          "texto": "No evento AWS re:Invent, na segunda-feira (30), a Amazon apresentou o Quick Docs, o Quick Sheets e o Quick Slides, aplicativos de texto, planilha e apresentação com IA dentro do Amazon Quick. A ideia é concorrer com o Microsoft Office e o Google Workspace. O Quick Docs entra em versão de testes em dezembro, e o Quick Sheets e o Quick Slides chegam em janeiro de 2027.",
+          "para_quem": "Para empresas que já usam a nuvem da Amazon (AWS) e o Amazon Quick e querem criar documentos com IA ligados aos próprios dados.",
+          "como_usar": "Ainda não dá para usar no dia a dia. Segundo o Digital Trends, os aplicativos entram no plano atual do Quick, que começa em 20 dólares por pessoa por mês. Se sua empresa já usa AWS, vale acompanhar a versão de testes do Quick Docs neste mês antes de decidir.",
+          "fontes": [
+            {
+              "nome": "Digital Trends",
+              "url": "https://www.digitaltrends.com/computing/amazon-is-the-latest-to-build-its-own-docs-sheets-and-slides-to-take-on-microsoft-and-google/",
+              "data": "2026-11-30"
+            },
+            {
+              "nome": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/business/2026/12/01/aws-expands-quick-with-ai-tools-for-docs-spreadsheets-and",
+              "data": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-11-30",
       "publicar_em": "2026-11-30T12:00:00Z",
