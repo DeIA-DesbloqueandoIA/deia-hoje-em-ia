@@ -1,6 +1,84 @@
 {
-  "atualizado_em": "2026-12-01T11:00:00Z",
+  "atualizado_em": "2026-12-02T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-02",
+      "publicar_em": "2026-12-02T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-02-claude-apple-watch",
+          "nivel": "ini",
+          "tema": "Ferramentas",
+          "titulo": "Claude chega ao Apple Watch",
+          "texto": "A Anthropic lançou na terça-feira (1º) um aplicativo do Claude para o Apple Watch. Nele, você conversa com o Claude por voz direto do relógio, começa uma conversa nova ou continua uma recente. O aplicativo está disponível em todos os planos, inclusive no gratuito, e precisa de um relógio com watchOS 26 ou mais recente pareado a um iPhone com o aplicativo do Claude atualizado.",
+          "para_quem": "Para quem já usa o Claude no iPhone e quer fazer perguntas rápidas por voz sem tirar o celular do bolso.",
+          "como_usar": "Atualize o aplicativo do Claude no iPhone e entre na sua conta. Se o Claude não aparecer no relógio, instale pelo app Watch do iPhone e abra o Claude no relógio com o iPhone por perto, que o login é feito sozinho. No plano Enterprise, a função vem desligada e precisa ser ativada por um administrador.",
+          "fontes": [
+            {
+              "nome": "Central de ajuda do Claude",
+              "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+              "data": "2026-12-01"
+            },
+            {
+              "nome": "Notas de versão do Claude",
+              "url": "https://support.claude.com/en/articles/12138966-release-notes",
+              "data": "2026-12-01"
+            },
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+              "data": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-gemini-android-auto-email",
+          "nivel": "ini",
+          "tema": "Ferramentas",
+          "titulo": "Gemini lê e resume seus e-mails no carro",
+          "texto": "O Google anunciou na terça-feira (1º) a atualização de dezembro do Android. Uma das novidades é que o Gemini no Android Auto passa a checar sua caixa de entrada, resumir e-mails longos e marcar com estrela os importantes, tudo por voz enquanto você dirige. Ele também consegue remarcar compromissos da agenda sem você tocar no celular.",
+          "para_quem": "Para quem passa muito tempo dirigindo e usa o Android Auto com o Gemini no celular.",
+          "como_usar": "É preciso um celular com Android 11 ou mais recente. Segundo o Google, a função vale nos países onde o Android Auto e o Gemini já funcionam. Com o celular conectado ao carro, peça ao Gemini por voz para ler ou resumir seus e-mails. Evite usar a tela enquanto dirige.",
+          "fontes": [
+            {
+              "nome": "Blog do Google",
+              "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+              "data": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-aws-greenlight",
+          "nivel": "int",
+          "tema": "Agentes",
+          "titulo": "Amazon cria regras que agentes de IA não conseguem burlar",
+          "texto": "No evento AWS re:Invent, na terça-feira (1º), a Amazon apresentou o AWS Greenlight, em versão de testes. A empresa escreve as regras do agente em linguagem comum, e o serviço transforma essas regras em verificações exatas, que rodam fora do agente. Toda ação do agente é conferida e bloqueada se quebrar alguma regra. A Delta Air Lines está entre as empresas que planejam usar o serviço.",
+          "muda": "Para quem está colocando agentes de IA para agir em sistemas da empresa, o recado é que regras escritas só no prompt não bastam, porque o agente pode ignorá-las. A tendência é separar as regras do agente e conferir cada ação antes de ela acontecer. Vale revisar quais ações seus agentes podem fazer sem nenhuma checagem.",
+          "fontes": [
+            {
+              "nome": "About Amazon",
+              "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+              "data": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-athena-duckdb",
+          "nivel": "dev",
+          "tema": "Dados",
+          "titulo": "Amazon Athena passa a rodar com DuckDB",
+          "texto": "A Amazon anunciou na terça-feira (1º), no re:Invent, uma versão de testes do Amazon Athena que usa o DuckDB, um banco de dados de código aberto muito usado para análise. Segundo a empresa, as consultas ficam até duas vezes mais rápidas que na versão 3 do Athena, e o custo cai até 50% em consultas de 100 GB ou mais. A equipe que criou o DuckDB agora faz parte da AWS e continua cuidando do projeto, que segue aberto. O DuckDB também vai chegar ao Amazon EMR e ao Amazon Redshift ao longo de 2027.",
+          "muda": "Para quem roda análises no Athena, vale testar a versão de testes com consultas reais e comparar tempo e custo antes de mudar algo em produção. Os números são da própria Amazon. Para quem já usa DuckDB no computador, as mesmas consultas devem ficar mais fáceis de levar para a nuvem da AWS.",
+          "fontes": [
+            {
+              "nome": "About Amazon",
+              "url": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
+              "data": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-01",
       "publicar_em": "2026-12-01T12:00:00Z",
