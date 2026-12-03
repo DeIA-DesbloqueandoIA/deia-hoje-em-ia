@@ -1,6 +1,68 @@
 {
-  "atualizado_em": "2026-12-02T11:00:00Z",
+  "atualizado_em": "2026-12-03T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-03",
+      "publicar_em": "2026-12-03T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-03-chatgpt-dots-plus",
+          "nivel": "ini",
+          "tema": "Agentes",
+          "titulo": "Agentes Dots do ChatGPT chegam ao plano Plus",
+          "texto": "A OpenAI liberou na quarta-feira (2) os Dots para assinantes do ChatGPT Plus no mundo todo. Os Dots são agentes pessoais que ficam ligados o tempo todo, aprendem suas preferências e cuidam de tarefas contínuas, como acompanhar anúncios de apartamentos ou avisar quando uma conta sobe. Eles também estão nos planos Pro e Business. O aplicativo do ChatGPT no celular ganhou uma aba própria para os Dots e uma tela que mostra o que cada um está fazendo, com opção de parar a tarefa.",
+          "para_quem": "Para quem assina o ChatGPT Plus e quer delegar tarefas repetitivas, como acompanhar preços, organizar e-mails ou preparar respostas.",
+          "como_usar": "Acesse chatgpt.com/dots e crie o seu Dot. Comece com uma tarefa simples e acompanhe o que ele faz pela tela de atividades antes de dar acesso a contas importantes. Tarefas que o Dot inicia no Codex contam no limite normal de uso do seu plano. Algumas funções, como pagamento pela carteira do ChatGPT, valem só nos Estados Unidos.",
+          "fontes": [
+            {
+              "nome": "OpenAI",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+              "data": "2026-12-02"
+            },
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+              "data": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-instagram-rotulo-ia",
+          "nivel": "ini",
+          "tema": "Redes sociais",
+          "titulo": "Instagram deixa de recomendar imagem de IA sem aviso",
+          "texto": "O Instagram anunciou na quarta-feira (2) que imagens e vídeos realistas feitos com IA, que possam passar por foto de verdade, precisam ter o aviso de conteúdo de IA. Posts assim sem o aviso deixam de ser recomendados para quem não segue a conta, e perfis que repetem o erro perdem a recomendação. Desenhos, arte digital e pequenas edições com IA não precisam do aviso. No Facebook, páginas que publicam pessoas criadas por IA passam a receber o rótulo de página gerada por IA.",
+          "muda": "Para quem cria conteúdo ou cuida das redes de uma empresa, vale marcar o aviso de IA em toda imagem realista gerada por IA antes de publicar. Segundo o Instagram, o rótulo em si não reduz o alcance, mas a falta dele tira o post das recomendações. Se um post for excluído das recomendações, dá para adicionar o aviso ou pedir revisão.",
+          "fontes": [
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+              "data": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-claude-aws-ai-factories",
+          "nivel": "int",
+          "tema": "Empresas",
+          "titulo": "Claude passa a rodar dentro do data center da empresa",
+          "texto": "A Amazon e a Anthropic anunciaram na quarta-feira (2), no AWS re:Invent, que os modelos Claude agora podem rodar nas AWS AI Factories, dentro do próprio data center do cliente. A AWS instala e opera os equipamentos, e o cliente entra com espaço e energia. Os dados enviados e as respostas ficam no local, sem sair para a nuvem. O serviço vale em países aprovados e é contratado pelo time de vendas da Anthropic ou da AWS. Entre as empresas citadas estão a Forlex, do Brasil, e a Petrobras, que está avaliando o uso.",
+          "muda": "Para empresas de setores regulados, como governo, bancos e energia, que não podiam mandar dados para a nuvem, usar o Claude passa a ser uma opção real. Para quem cuida de tecnologia nessas empresas, vale levantar quais tarefas hoje ficam de fora da IA por regra de dados e conversar com o time comercial sobre disponibilidade e custo, que não foram divulgados.",
+          "fontes": [
+            {
+              "nome": "About Amazon",
+              "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+              "data": "2026-12-02"
+            },
+            {
+              "nome": "Claude",
+              "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+              "data": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-02",
       "publicar_em": "2026-12-02T12:00:00Z",
