@@ -1,6 +1,78 @@
 {
-  "atualizado_em": "2026-12-03T11:00:00Z",
+  "atualizado_em": "2026-12-04T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-04",
+      "publicar_em": "2026-12-04T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-04-criptografia-pos-quantica",
+          "nivel": "int",
+          "tema": "Segurança",
+          "titulo": "Big techs pedem pressa na troca da criptografia",
+          "texto": "Agências de segurança dos Estados Unidos, como a NSA e a CISA, divulgaram na quarta-feira (2) um alerta pedindo que as organizações acelerem a troca da criptografia atual pela criptografia pós-quântica, padronizada pelo NIST. O motivo são avanços recentes de modelos de IA de ponta, que resolveram problemas de matemática ligados à segurança digital. As agências afirmam que esses avanços não são uma ameaça imediata à criptografia de hoje. No mesmo dia, grandes empresas de tecnologia, entre elas Amazon, Anthropic, Apple, Google, Microsoft e OpenAI, publicaram uma declaração conjunta apoiando a orientação e pedindo a migração o quanto antes.",
+          "muda": "Para quem cuida de TI ou segurança, vale começar agora um inventário de onde a empresa usa criptografia, como certificados, VPNs, assinaturas digitais e sistemas antigos, e perguntar aos fornecedores quando terão suporte pós-quântico. Ativar o TLS 1.3 e aplicar as atualizações dos fornecedores já ajuda. Para quem só usa a internet no dia a dia, não há nada a fazer agora além de manter aplicativos e sistemas atualizados.",
+          "fontes": [
+            {
+              "nome": "Anthropic",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+              "data": "2026-12-02"
+            },
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+              "data": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-gemini-4-live-translate",
+          "nivel": "ini",
+          "tema": "Assistentes",
+          "titulo": "Gemini conversa e traduz mais rápido por voz",
+          "texto": "O Google lançou na quarta-feira (2) o Gemini 4 Live, que deixa as conversas por voz no app do Gemini cerca de três vezes mais rápidas para começar a responder, e o Gemini 4 Live Translate, para tradução falada em mais de 70 idiomas. No Google Meet e no app Google Tradutor, a tradução agora começa em menos de dois segundos, contra mais de três antes. O app do Gemini também ganhou novas vozes com sotaque local, incluindo uma opção com sotaque brasileiro.",
+          "para_quem": "Para quem conversa com o Gemini por voz, faz reuniões com pessoas de outros países ou precisa entender um idioma estrangeiro em viagens.",
+          "como_usar": "No app do Gemini, abra o modo Live e fale normalmente. Para traduzir uma conversa ao vivo, use o app Google Tradutor no Android ou no iPhone, que funciona com qualquer fone de ouvido. No Google Meet, a tradução de fala vale para assinantes elegíveis dos planos Google AI e para clientes elegíveis do Google Workspace, e está sendo liberada aos poucos.",
+          "fontes": [
+            {
+              "nome": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+              "data": "2026-12-02"
+            },
+            {
+              "nome": "Digital Trends",
+              "url": "https://www.digitaltrends.com/computing/gemini-4-live-translate-cuts-the-awkward-lag-from-translated-google-meet-calls/",
+              "data": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-openai-grok-build",
+          "nivel": "dev",
+          "tema": "Programação",
+          "titulo": "Modelos da OpenAI continuam no antigo Cursor",
+          "texto": "A OpenAI anunciou na quarta-feira (2) um novo acordo com a SpaceX que mantém os modelos da OpenAI disponíveis no Grok Build, novo nome do editor de código Cursor. Em agosto, depois que a SpaceX comprou o Cursor, a OpenAI tinha avisado que cortaria o acesso em 12 de novembro, e depois adiou o corte. Segundo a OpenAI, o acordo traz regras mais rígidas sobre como os modelos e as respostas deles podem ser usados. Na segunda-feira (30), a SpaceX juntou seus produtos de programação sob o nome Grok Build, e o Cursor virou o aplicativo de computador do Grok Build.",
+          "muda": "Para quem programa com o Cursor, o editor, as sessões de agentes e a escolha de modelos seguem praticamente iguais, só que com o nome Grok Build. Quem depende dos modelos da OpenAI não precisa migrar de ferramenta por enquanto. Vale conferir no seu plano quais modelos estão incluídos, porque a assinatura do X que dá acesso ao app cobra à parte pelos modelos de outras empresas.",
+          "fontes": [
+            {
+              "nome": "OpenAI",
+              "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+              "data": "2026-12-02"
+            },
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+              "data": "2026-12-02"
+            },
+            {
+              "nome": "The New Stack",
+              "url": "https://thenewstack.io/spacex-cursor-grok-build/",
+              "data": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-03",
       "publicar_em": "2026-12-03T12:00:00Z",
