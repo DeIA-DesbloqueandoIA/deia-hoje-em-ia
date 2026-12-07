@@ -1,6 +1,77 @@
 {
-  "atualizado_em": "2026-12-04T11:00:00Z",
+  "atualizado_em": "2026-12-07T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-07",
+      "publicar_em": "2026-12-07T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-07-chrome-certificados-p256",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "Chrome vai barrar certificados P-256 em março",
+          "texto": "A OpenAI e a Anthropic confirmaram, em declaração conjunta publicada no dia 5, que pesquisadores das duas empresas encontraram fraquezas na matemática de parte da criptografia usada na internet ao testar modelos ainda não lançados. Segundo elas, não há ameaça imediata ao público, e as duas anteciparam para o primeiro semestre de 2027 a migração dos próprios sistemas para a criptografia pós-quântica. Na mesma semana, o Google avisou que, a partir de 15 de março de 2027, o Chrome deixa de confiar em autoridades certificadoras que usam chaves ECDSA P-256. Sites com certificados ligados a essas autoridades passam a mostrar um aviso de segurança em tela cheia.",
+          "muda": "Para quem cuida de sites e servidores, vale conferir agora se algum certificado da cadeia vem de uma autoridade com chave ECDSA P-256 e, se vier, pedir a troca à certificadora ou à hospedagem antes de 15 de março. O Google também recomenda ativar a troca de chaves híbrida X25519MLKEM768 no servidor. Quem só navega na internet não precisa fazer nada além de manter o navegador atualizado.",
+          "fontes": [
+            {
+              "nome": "OpenAI",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+              "data": "2026-12-05"
+            },
+            {
+              "nome": "Google",
+              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+              "data": "2026-12-03"
+            },
+            {
+              "nome": "Digital Trends",
+              "url": "https://www.digitaltrends.com/computing/chrome-firefox-ai-security-threats/",
+              "data": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-fbi-ataques-automatizados-ia",
+          "nivel": "int",
+          "tema": "Segurança",
+          "titulo": "FBI alerta para ataques hackers feitos com IA",
+          "texto": "O FBI publicou no dia 5 um alerta dizendo que criminosos estão usando ferramentas de IA para automatizar ataques contra governos, polícias e empresas de infraestrutura crítica. Essas ferramentas fazem sozinhas boa parte das etapas, do reconhecimento da rede ao roubo de dados, mas ainda são comandadas por pessoas. O principal exemplo citado é o ARTEX, uma ferramenta aberta de teste de invasão que passou a ser usada por atacantes semanas depois de lançada, em julho.",
+          "muda": "Para quem cuida de TI ou segurança, as recomendações do FBI valem para qualquer empresa: listar tudo o que fica exposto na internet, dar a cada sistema só as permissões que ele precisa e trocar chaves e senhas fixas de sistemas por credenciais de curta duração. Também vale impedir que assistentes de IA que leem conteúdo de fora, como e-mails e sites, façam pagamentos ou mudem cadastros sem a aprovação de uma pessoa.",
+          "fontes": [
+            {
+              "nome": "FBI (IC3)",
+              "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+              "data": "2026-12-05"
+            },
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+              "data": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-youtube-musica-ia",
+          "nivel": "ini",
+          "tema": "Música",
+          "titulo": "YouTube deixa de pagar por música feita só por IA",
+          "texto": "O YouTube anunciou na sexta-feira (4) que músicas feitas inteiramente por IA deixam de entrar na divisão do dinheiro das assinaturas, para que uma parte maior vá para artistas humanos. As músicas continuam na plataforma, mas as recomendações do YouTube e do YouTube Music vão favorecer músicas de qualidade feitas por pessoas. Músicas em que a IA teve papel importante passam a receber um rótulo. O YouTube também começou a liberar uma ferramenta que encontra vídeos que imitam com IA a voz de um cantor.",
+          "muda": "Para quem ouve música no YouTube, fica mais fácil saber quando uma faixa foi feita com IA e menos provável cair em músicas de IA de baixa qualidade. Para quem cria música, faixas feitas só com IA não devem render dinheiro das assinaturas. Artistas que aderirem à nova ferramenta podem pedir a remoção de vídeos que imitam a sua voz ou deixá-los no ar.",
+          "fontes": [
+            {
+              "nome": "YouTube",
+              "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+              "data": "2026-12-04"
+            },
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+              "data": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-04",
       "publicar_em": "2026-12-04T12:00:00Z",
