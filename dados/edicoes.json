@@ -1,6 +1,53 @@
 {
-  "atualizado_em": "2026-12-07T11:00:00Z",
+  "atualizado_em": "2026-12-08T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-08",
+      "publicar_em": "2026-12-08T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-08-contexto-interoperavel-agentes",
+          "nivel": "int",
+          "tema": "Agentes",
+          "titulo": "Big techs querem que agentes de IA compartilhem contexto",
+          "texto": "OpenAI, Microsoft, Nvidia e Notion publicaram na segunda-feira (7) uma carta em que se comprometem a apoiar e criar padrões para que agentes de IA de empresas diferentes usem as mesmas informações de trabalho. A ideia é que bases de conhecimento, habilidades, instruções e documentos criados para um agente funcionem também em outro. O grupo parte de padrões que já existem, como o MCP, o AGENTS.md e o Agent Skills, e convida outras empresas a participar. A carta deixa de fora o histórico de conversas e as memórias do assistente, que cada empresa pode manter fechados.",
+          "muda": "Para quem usa agentes de IA no trabalho, a tendência é ficar mais fácil trocar de ferramenta sem reensinar tudo do zero, levando documentos, instruções e habilidades salvas. O que o assistente aprendeu sobre você nas conversas pode não ir junto. Por enquanto é só um compromisso, sem data, então vale guardar suas instruções e habilidades em formatos abertos, como arquivos de texto, em vez de deixá-las presas a um só aplicativo.",
+          "fontes": [
+            {
+              "nome": "Interoperable Context (carta oficial)",
+              "url": "https://interoperable-context.org/letter",
+              "data": "2026-12-07"
+            },
+            {
+              "nome": "The Next Web",
+              "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private",
+              "data": "2026-12-07"
+            },
+            {
+              "nome": "Implicator",
+              "url": "https://www.implicator.ai/nvidia-openai-microsoft-notion-form-new-consortium-expand/",
+              "data": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-nvidia-modelos-abertos-neurips",
+          "nivel": "dev",
+          "tema": "Modelos abertos",
+          "titulo": "Nvidia libera modelos abertos para pesquisa",
+          "texto": "A Nvidia publicou na segunda-feira (7), durante a conferência NeurIPS, uma série de modelos e ferramentas abertas para pesquisadores e desenvolvedores. Entre eles está o Nemotron-Cascade, família de modelos de raciocínio cujo modelo de 14 bilhões de parâmetros, segundo a empresa, supera o DeepSeek-R1-0528 em testes de programação. Também saíram o NeMo User Sim, que testa agentes simulando conversas com usuários, o STRATA, modelo de simulação da atmosfera com resolução de cerca de 5 km, e um modelo de 2 bilhões de parâmetros para navegação de robôs.",
+          "para_quem": "Para quem desenvolve com modelos abertos, testa agentes antes de colocá-los em produção ou pesquisa clima e robótica.",
+          "como_usar": "Os modelos e os dados estão no Hugging Face, nas coleções da Nvidia, e o código do NeMo User Sim e do STRATA está no GitHub, com links na página da empresa. A página não informa a licença de cada modelo, então confira os termos no Hugging Face antes de usar em um produto comercial.",
+          "fontes": [
+            {
+              "nome": "Nvidia",
+              "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+              "data": "2026-12-07"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-07",
       "publicar_em": "2026-12-07T12:00:00Z",
