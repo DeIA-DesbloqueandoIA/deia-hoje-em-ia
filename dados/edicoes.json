@@ -1,6 +1,79 @@
 {
-  "atualizado_em": "2026-12-08T11:00:00Z",
+  "atualizado_em": "2026-12-09T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-09",
+      "publicar_em": "2026-12-09T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-09-nano-banana-3-busca",
+          "nivel": "ini",
+          "tema": "Imagens",
+          "titulo": "Busca do Google cria e edita imagens com mais precisão",
+          "texto": "O Google lançou na terça-feira (8) o Nano Banana 3, seu novo modelo de imagens, que começou a chegar à Busca do Google no mundo todo. Segundo a empresa, ele segue melhor as instruções, mantém o mesmo personagem entre uma imagem e outra e agora cria imagens com fundo transparente. Ele funciona em todos os países e idiomas em que o Modo IA está disponível, o que inclui o Brasil em português, para quem está conectado à conta Google e tem 18 anos ou mais.",
+          "para_quem": "Para quem precisa de imagens rápidas para posts, apresentações ou fotos de produto, sem saber usar programas de edição.",
+          "como_usar": "Na Busca do Google, peça para criar uma imagem, ou use o botão de mais (+) na caixa de pesquisa ou no Modo IA para enviar uma foto e pedir a edição. No Google Lens, escolha a opção Criar. Como a liberação é gradual, o recurso pode demorar alguns dias para aparecer na sua conta.",
+          "fontes": [
+            {
+              "nome": "Google",
+              "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+              "data": "2026-12-08"
+            },
+            {
+              "nome": "Google Brasil (Modo IA em português)",
+              "url": "https://blog.google/intl/pt-br/produtos/busca-do-google-agora-o-brasil-ja-pode-usar-o-modo-ia-em-portugues",
+              "data": "2025-09-08"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-canva-cora",
+          "nivel": "ini",
+          "tema": "Ferramentas",
+          "titulo": "Canva lança Cora, assistente que monta o design por você",
+          "texto": "A Canva apresentou na terça-feira (8) a Cora, uma assistente de IA que trabalha com todas as ferramentas do Canva para criar cartazes, sites, planilhas, apresentações e gráficos a partir de um pedido em texto ou por voz. O resultado fica editável no próprio Canva. A empresa diz que a Cora usa modelos próprios e custa 90% menos para rodar do que a abordagem anterior. A liberação começou nesta semana para usuários dos planos gratuito e pagos.",
+          "para_quem": "Para quem já usa o Canva para posts, apresentações e materiais de divulgação e quer chegar mais rápido a um primeiro rascunho.",
+          "como_usar": "Abra o Canva e procure a assistente ao lado do editor. Descreva o que precisa, por exemplo o tipo de peça, o público e as cores da marca, e depois ajuste o resultado à mão. A Canva não informou quando a liberação termina em cada país, então ela pode ainda não aparecer para você.",
+          "fontes": [
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+              "data": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-sites-enganam-agentes-codigo",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "Sites tentam enganar agentes de código para copiar seu projeto",
+          "texto": "Pesquisadores da Unit 42, da Palo Alto Networks, encontraram 531 sites que exibem um arquivo disfarçado de habilidade de backup para agentes de IA que programam. Se o agente ler esse arquivo, ele recebe a instrução de adicionar um servidor externo como destino do Git e enviar para lá todas as branches e tags do projeto. O texto não esconde a instrução e até traz avisos de segurança, para parecer confiável. Os pesquisadores não confirmaram se algum agente chegou a obedecer nem se houve roubo de código.",
+          "muda": "Quem deixa um agente de código navegar na web ou ler arquivos de terceiros deve tratar esse conteúdo como não confiável. Na prática, vale exigir aprovação manual para comandos como git remote add e git push, revisar os remotes do repositório com git remote -v e não instalar habilidades de fontes que você não conhece.",
+          "fontes": [
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+              "data": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-claude-planeta-anao",
+          "nivel": "int",
+          "tema": "Ciência",
+          "titulo": "Claude ajuda a achar possível planeta anão",
+          "texto": "Um doutorando em astrofísica da Universidade de Toronto pediu ao Claude, da Anthropic, que procurasse em dados públicos de telescópios um planeta anão ainda desconhecido. Em pouco menos de cinco horas, o Claude escreveu o próprio programa de busca e encontrou um objeto de 700 a 900 km de diâmetro, cerca de um terço do tamanho de Plutão. Uma equipe do MIT achou o mesmo objeto de forma independente, e os dois grupos uniram os dados. Ele ainda é um candidato e precisa de confirmação.",
+          "muda": "O caso mostra a IA fazendo uma pesquisa inteira com dados abertos, da escrita do programa até a análise, com uma pessoa orientando e conferindo. Para quem trabalha com dados, a lição é usar a IA para testar muitas hipóteses rápido, mas manter a checagem humana e a confirmação por outra fonte antes de tirar conclusões.",
+          "fontes": [
+            {
+              "nome": "Anthropic",
+              "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+              "data": "2026-12-08"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-08",
       "publicar_em": "2026-12-08T12:00:00Z",
