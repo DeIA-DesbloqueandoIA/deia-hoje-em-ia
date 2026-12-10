@@ -1,6 +1,54 @@
 {
-  "atualizado_em": "2026-12-09T11:00:00Z",
+  "atualizado_em": "2026-12-10T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-10",
+      "publicar_em": "2026-12-10T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-10-gemini-agent-minis",
+          "nivel": "int",
+          "tema": "Agentes",
+          "titulo": "Google libera agente do Gemini para empresas",
+          "texto": "O Google começou a liberar na quarta-feira (9) o Gemini agent, um agente de IA para o trabalho que recebe um objetivo e executa as etapas sozinho, como pesquisar, analisar dados e montar documentos. Ele funciona dentro do Gmail, do Google Chat, do Docs, do Planilhas e do Apresentações, e também se conecta ao Slack, ao Microsoft 365 e ao Salesforce. A empresa também lançou os minis, assistentes menores que você cria descrevendo a tarefa em texto, para cuidar de trabalhos repetidos como relatórios semanais. Os administradores podem ainda escolher usar modelos da Anthropic e, em breve, da OpenAI dentro do agente.",
+          "para_quem": "Para empresas que já usam o Google Workspace e querem tirar das pessoas tarefas repetidas, como montar relatórios, organizar informações de clientes ou responder pedidos internos.",
+          "como_usar": "A liberação é gradual. Ela começa pelos novos clientes dos planos Business, e quem já é cliente deve ver o agente nas próximas semanas. Vale pedir ao administrador da conta para acompanhar a chegada e definir quais dados os minis podem acessar, já que eles só enxergam o que for compartilhado com eles.",
+          "fontes": [
+            {
+              "nome": "Google Cloud",
+              "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+              "data": "2026-12-09"
+            },
+            {
+              "nome": "9to5Google",
+              "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+              "data": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-synthesia-detector-video",
+          "nivel": "ini",
+          "tema": "Vídeo",
+          "titulo": "Synthesia cria detector gratuito para seus vídeos de IA",
+          "texto": "A Synthesia, empresa que cria vídeos com apresentadores feitos por IA, lançou na quarta-feira (9) um detector gratuito, que não exige cadastro. Você envia um vídeo em MP4, MOV ou WebM e a ferramenta procura as marcas que a Synthesia coloca nos vídeos feitos na plataforma dela. O detector só reconhece vídeos da própria Synthesia. Se ele não encontrar marcas, isso não prova que o vídeo foi feito sem IA.",
+          "para_quem": "Para quem recebe vídeos com apresentadores e quer checar se foram feitos com IA antes de compartilhar, por exemplo em mensagens de golpe ou em conteúdo de marca.",
+          "como_usar": "Acesse a página do detector no site da Synthesia e envie o arquivo do vídeo. Lembre que editar ou repostar o vídeo pode apagar as marcas, então use o resultado como uma pista e não como prova final. Segundo a empresa, o arquivo enviado é apagado depois da checagem.",
+          "fontes": [
+            {
+              "nome": "Synthesia",
+              "url": "https://www.synthesia.io/post/synthesia-free-ai-video-detector",
+              "data": "2026-12-09"
+            },
+            {
+              "nome": "Synthesia (detector)",
+              "url": "https://www.synthesia.io/features/ai-video-detector",
+              "data": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-09",
       "publicar_em": "2026-12-09T12:00:00Z",
