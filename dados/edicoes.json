@@ -1,6 +1,69 @@
 {
-  "atualizado_em": "2026-12-10T11:00:00Z",
+  "atualizado_em": "2026-12-11T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-11",
+      "publicar_em": "2026-12-11T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-11-claude-duet-sem-fila",
+          "nivel": "int",
+          "tema": "Agentes",
+          "titulo": "Claude Duet sai da fila de espera para planos pagos",
+          "texto": "A Anthropic anunciou na quarta-feira (10) que o Claude Duet saiu da fase de prévia e não tem mais lista de espera. O Duet é um agente que olha as ferramentas conectadas, como e-mail e agenda, e assume tarefas sem você pedir. Ele está disponível para assinantes dos planos Pro, Max, Ultra e Team no iPhone, no Android, no Mac e na web. Por enquanto ficam de fora apenas o Espaço Econômico Europeu, o Reino Unido e a Suíça.",
+          "para_quem": "Para quem assina um plano pago do Claude e perde tempo organizando e-mails, agenda e documentos repetidos no dia a dia.",
+          "como_usar": "Conecte primeiro só as contas que você quer que o agente veja. A própria Anthropic avisa que o Duet pede confirmação antes de ações importantes, como enviar um e-mail ou fazer uma compra, mas nem sempre pergunta antes, por exemplo em tarefas agendadas. Nos planos Team, o Duet liga sozinho em 17 de dezembro, e o dono da conta pode ativar antes ou deixar desligado.",
+          "fontes": [
+            {
+              "nome": "Claude (changelog)",
+              "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+              "data": "2026-12-10"
+            },
+            {
+              "nome": "Digital Trends",
+              "url": "https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/",
+              "data": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-gemini-transcribe",
+          "nivel": "int",
+          "tema": "Áudio",
+          "titulo": "Google lança modelos de transcrição do Gemini",
+          "texto": "O Google lançou na quarta-feira (10) dois modelos para transformar áudio em texto. O Gemini Transcribe Live 1 transcreve em tempo real, inclusive ligações telefônicas, e o Gemini Transcribe 1 trabalha com gravações de até 8 horas, marca o horário de cada palavra e separa até 8 pessoas falando em áudios de menos de 15 minutos. Os modelos já estão no app do Gemini e nas legendas automáticas do YouTube, inclusive nos Shorts. Para desenvolvedores, eles estão na API do Gemini e no Google AI Studio.",
+          "para_quem": "Para quem transcreve reuniões, entrevistas, aulas ou atendimentos por telefone, e para equipes que criam assistentes de voz.",
+          "como_usar": "No dia a dia, use o app do Gemini para transcrever um áudio e confira os nomes próprios antes de usar o texto. Quem desenvolve pode testar no Google AI Studio e enviar uma lista de até 1.000 termos, como nomes de produtos e clientes, para melhorar o acerto. O Google não informou preços nem detalhou a lista de idiomas, então vale testar com seus próprios áudios em português.",
+          "fontes": [
+            {
+              "nome": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+              "data": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-chatgpt-pausa-violencia",
+          "nivel": "ini",
+          "tema": "Segurança",
+          "titulo": "ChatGPT pode pausar contas por 24 horas em casos de violência",
+          "texto": "A OpenAI anunciou na terça-feira (9) novas medidas para conversas no ChatGPT que mostram interesse persistente e preocupante em violência. Primeiro aparece um aviso, depois a conversa pode ser encerrada e, se o problema se repetir em outras conversas, a conta pode ficar suspensa por 24 horas. A empresa diz que falar sobre violência, por si só, não é motivo para encerrar um chat. No caso de adolescentes com conta ligada à dos pais, os responsáveis podem receber um aviso de segurança.",
+          "muda": "Quem usa o ChatGPT para temas como notícias policiais, roteiros ou estudos pode continuar fazendo isso, já que o foco são casos de fixação em violência. Se a conta for suspensa, a pessoa sai de todos os espaços de trabalho ligados a ela por 24 horas, e o e-mail de suspensão traz as instruções para recorrer. A liberação é gradual, então pode ainda não valer para todas as contas.",
+          "fontes": [
+            {
+              "nome": "OpenAI",
+              "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+              "data": "2026-12-09"
+            },
+            {
+              "nome": "Central de Ajuda da OpenAI",
+              "url": "https://help.openai.com/en/articles/20001424",
+              "data": "2026-12-09"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-10",
       "publicar_em": "2026-12-10T12:00:00Z",
