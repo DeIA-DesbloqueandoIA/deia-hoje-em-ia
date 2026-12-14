@@ -1,6 +1,53 @@
 {
-  "atualizado_em": "2026-12-11T11:00:00Z",
+  "atualizado_em": "2026-12-14T11:00:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-14",
+      "publicar_em": "2026-12-14T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-14-gpt-6-3-astra",
+          "nivel": "int",
+          "tema": "Modelos",
+          "titulo": "OpenAI lança o GPT-6.3 Astra",
+          "texto": "A OpenAI lançou na quinta-feira (11) o GPT-6.3 Astra, seu novo modelo principal. Segundo a empresa, ele escreve código e desenha interfaces melhor e agora entende áudio e vídeo diretamente, captando detalhes que se perdem numa transcrição ou numa imagem parada. O modelo está sendo liberado no ChatGPT e no Codex para os planos Plus, Pro, Business, Edu e Enterprise. A OpenAI não citou o plano gratuito no anúncio.",
+          "para_quem": "Para quem assina um plano pago do ChatGPT e analisa reuniões gravadas, vídeos ou aulas, e para quem programa com o Codex ou pela API.",
+          "como_usar": "No ChatGPT, envie um áudio ou vídeo curto e peça um resumo ou pontos de atenção, conferindo o resultado antes de usar. No Codex, o novo modo persistente, ligado nas configurações, deixa o modelo trabalhar num mesmo pedido por horas, às vezes mais de um dia. Na API, o nome é gpt-6.3-astra e o preço continua o mesmo do GPT-6.2 Astra: 8 dólares por milhão de tokens de entrada e 40 dólares por milhão de tokens de saída.",
+          "fontes": [
+            {
+              "nome": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "data": "2026-12-11"
+            },
+            {
+              "nome": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+              "data": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-gitlab-instrucoes-ocultas",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "GitLab escondia instruções para agentes de IA",
+          "texto": "Um pesquisador mostrou na quarta-feira (10) que, desde a versão 19.2, as páginas de itens de trabalho do GitLab trazem um bloco escondido com instruções para agentes de IA. O texto manda o agente ler o README e o AGENTS.md do projeto e chama a ferramenta de linha de comando glab de obrigatória, com um link para um arquivo que pode mudar a qualquer momento. O bloco aparece mesmo com o GitLab Duo desligado e não há opção para o administrador removê-lo. O GitLab aprovou uma mudança que suaviza o texto, mas ela ainda não saiu em nenhuma versão.",
+          "muda": "Se você usa agentes de código em projetos no GitLab, saiba que eles podem estar lendo instruções que você não vê na tela. Para conferir, procure data-testid=\"ai-context\" no código-fonte de uma página de item de trabalho. Trate o conteúdo de páginas e arquivos baixados como dado, não como ordem, dê ao agente o mínimo de permissão e exija aprovação humana antes de qualquer alteração.",
+          "fontes": [
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+              "data": "2026-12-11"
+            },
+            {
+              "nome": "DeraPage (pesquisador)",
+              "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+              "data": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-11",
       "publicar_em": "2026-12-11T12:00:00Z",
