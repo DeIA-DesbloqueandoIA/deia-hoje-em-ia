@@ -1,6 +1,90 @@
 {
-  "atualizado_em": "2026-12-14T11:00:00Z",
+  "atualizado_em": "2026-12-15T10:39:11Z",
   "edicoes": [
+    {
+      "data": "2026-12-15",
+      "publicar_em": "2026-12-15T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-15-chatgpt-skydive",
+          "nivel": "int",
+          "tema": "Agentes",
+          "titulo": "ChatGPT passa a usar o Mac por comando de voz",
+          "texto": "A OpenAI lançou nesta segunda-feira (14) o Skydive, um recurso do aplicativo do ChatGPT para Mac que vê a tela, clica, digita e navega entre os programas enquanto você fala ou escreve o que quer. Segundo a empresa, ele responde muitas vezes mais rápido que o uso de computador que já existia no ChatGPT, e você pode corrigir o rumo no meio da tarefa. Por enquanto vale para os planos Pro (fora da Europa, Reino Unido e Suíça) e Business Premium. A versão para Windows ainda não tem data.",
+          "para_quem": "Para quem assina o ChatGPT Pro ou Business Premium, usa Mac e repete tarefas de clicar e preencher em vários programas.",
+          "como_usar": "Atualize o aplicativo do ChatGPT para Mac e clique no ícone do Skydive, no canto inferior esquerdo, ao lado do seu perfil. Comece por tarefas simples e acompanhe na tela. Antes de enviar mensagens ou apagar arquivos ele pausa alguns segundos para você revisar, e para interromper basta mexer o mouse ou apertar Esc duas vezes. O uso desconta dos mesmos limites do ChatGPT e do Codex.",
+          "fontes": [
+            {
+              "nome": "OpenAI",
+              "url": "https://openai.com/index/meet-skydive/",
+              "data": "2026-12-14"
+            },
+            {
+              "nome": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+              "data": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-claude-widgets",
+          "nivel": "ini",
+          "tema": "Ferramentas",
+          "titulo": "Claude cria widgets para a tela do celular",
+          "texto": "A Anthropic liberou nesta segunda-feira (14), em versão de testes, a criação de widgets para a tela inicial do celular pelo Claude. Você descreve o que quer ver, como a pauta da próxima reunião ou uma contagem regressiva, e o Claude monta o widget, que pode puxar dados de aplicativos conectados e se atualiza sozinho a cada 15 a 60 minutos. O recurso vale para os planos Pro, Max e Ultra, no iPhone e iPad com iOS 26.4 ou mais novo e no Android 12 ou mais novo.",
+          "para_quem": "Para quem assina um plano pago do Claude e quer ver de relance uma informação que hoje precisa abrir um aplicativo para conferir.",
+          "como_usar": "Atualize o aplicativo do Claude e peça, por exemplo: \"crie um widget com minhas três próximas reuniões\". No iPhone, segure o dedo na tela inicial, toque em Editar, depois em Adicionar Widget e escolha Claude. Por ser um teste, o widget pode não sair certo na primeira tentativa e ainda não pode ser compartilhado. Os pedidos contam no limite de uso do seu plano.",
+          "fontes": [
+            {
+              "nome": "Claude (Anthropic)",
+              "url": "https://claude.com/resources/articles/make-widgets",
+              "data": "2026-12-14"
+            },
+            {
+              "nome": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/",
+              "data": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-gemini-agente-live",
+          "nivel": "ini",
+          "tema": "Assistentes",
+          "titulo": "Gemini ganha agente e um Gemini Live mais rápido",
+          "texto": "O Google anunciou nesta segunda-feira (14) um agente no aplicativo Gemini que faz um resumo da manhã, avisa sobre conflitos na agenda e e-mails urgentes, rascunha respostas no Gmail e pesquisa preços. O agente começa pelos Estados Unidos, Canadá, Austrália e Coreia do Sul, e o Google promete levar a mais países no início do ano que vem. Já o Gemini Live, a conversa por voz e câmera, passa a usar um novo modelo e ganha a capacidade de executar tarefas, de graça, no Android e no iPhone, em mais de 70 idiomas nos países onde já está disponível.",
+          "para_quem": "Para quem já usa o Gemini no celular, inclusive no plano gratuito, e quer resolver pequenas tarefas conversando por voz.",
+          "como_usar": "Atualize o aplicativo Gemini e abra o Gemini Live. Experimente apontar a câmera para algo e pedir uma tarefa com mais de um passo, como listar itens de uma prateleira. A novidade chega aos poucos, então pode demorar alguns dias para aparecer. A aba do agente ainda não tem data para o Brasil.",
+          "fontes": [
+            {
+              "nome": "Google",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+              "data": "2026-12-14"
+            },
+            {
+              "nome": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+              "data": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-elevenlabs-dublagem-musica",
+          "nivel": "int",
+          "tema": "Áudio",
+          "titulo": "ElevenLabs passa a dublar também músicas",
+          "texto": "A ElevenLabs lançou nesta terça-feira (15) a versão 2.5 do seu dublador por IA, que agora traduz também músicas cantadas e devolve a faixa completa com a voz no novo idioma. A empresa diz que o modelo atende mais de 90 idiomas e que, em relação à versão anterior, erra 60% menos palavras e deixa 64% menos trechos sem dublagem. Está disponível no ElevenCreative, na API e no ElevenMusic.",
+          "muda": "Quem produz vídeos, cursos ou conteúdo musical pode testar versões em outros idiomas sem regravar a voz. Antes de publicar, peça a alguém fluente para ouvir o resultado, e use apenas vozes e músicas sobre as quais você tem direitos.",
+          "fontes": [
+            {
+              "nome": "ElevenLabs",
+              "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+              "data": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-14",
       "publicar_em": "2026-12-14T12:00:00Z",
