@@ -1,6 +1,64 @@
 {
-  "atualizado_em": "2026-12-15T10:39:11Z",
+  "atualizado_em": "2026-12-16T10:39:14Z",
   "edicoes": [
+    {
+      "data": "2026-12-16",
+      "publicar_em": "2026-12-16T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-16-anthropic-indice-economico",
+          "nivel": "ini",
+          "tema": "Trabalho",
+          "titulo": "IA aumenta a produtividade, mas ainda não mexe em salários",
+          "texto": "A Anthropic publicou nesta terça-feira (15) um novo relatório do seu Índice Econômico. Segundo o estudo, a produtividade nos setores mais expostos à IA nos Estados Unidos cresceu mais de 20% desde o fim de 2022, contra 3% nos demais, e a empresa estima, com cautela, que a IA soma de 0,3 a 1 ponto por ano ao crescimento da produtividade do país desde 2025. Até agora não há efeito visível no desemprego nem nos salários, mas o relatório aponta sinais de alerta, como a queda nas vagas para iniciantes em funções expostas à IA e o primeiro encolhimento em mais de dez anos do emprego em centrais de atendimento. Os próprios autores lembram que a IA provavelmente não é a única causa desses números.",
+          "muda": "Os dados são dos Estados Unidos, mas mostram para onde o mercado caminha: quem usa IA bem tende a produzir mais, e as tarefas de entrada são as primeiras a mudar. Vale olhar para a sua rotina e ver quais tarefas repetitivas a IA já faz, para investir tempo nas partes do trabalho que exigem julgamento e relacionamento.",
+          "fontes": [
+            {
+              "nome": "Anthropic",
+              "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+              "data": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-google-lyria-4",
+          "nivel": "int",
+          "tema": "Áudio",
+          "titulo": "Google lança o Lyria 4, que compõe músicas de até 5 minutos",
+          "texto": "O Google DeepMind lançou nesta terça-feira (15) o Lyria 4, seu novo modelo de música. Antes de gerar o áudio, ele monta um plano da canção com andamento, instrumentos e letra, e cria faixas de 45 segundos a cinco minutos, que podem ser editadas por trechos, inclusive a partir de uma melodia cantarolada ou de um instrumento gravado por você. Está disponível no Google Flow Music, na API do Gemini e no Google AI Studio, e chega ao aplicativo Gemini como prévia para assinantes do plano Ultra. Toda faixa criada ou editada leva uma marca d'água invisível, o SynthID.",
+          "para_quem": "Para quem produz vídeos, podcasts, cursos ou campanhas e precisa de trilhas originais, e para desenvolvedores que querem gerar música dentro dos próprios aplicativos.",
+          "como_usar": "Experimente pelo Google Flow Music ou pelo Google AI Studio: descreva o estilo, o clima e a duração da música e depois ajuste só o trecho que não ficou bom, em vez de gerar tudo de novo. A letra pode ser traduzida para o português. Os recursos variam por produto e país, e o Google ainda não divulgou preços, então confira as condições antes de usar em projetos comerciais.",
+          "fontes": [
+            {
+              "nome": "Google DeepMind",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "data": "2026-12-15"
+            },
+            {
+              "nome": "Music Business Worldwide",
+              "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
+              "data": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-ai-studio-10-apps",
+          "nivel": "dev",
+          "tema": "Programação",
+          "titulo": "Google AI Studio publica até 10 apps de graça",
+          "texto": "O Google anunciou nesta terça-feira (15) que o AI Studio passa a permitir publicar até 10 aplicativos sem custo, contra 2 antes, rodando no Cloud Run e sem precisar cadastrar forma de pagamento, para contas elegíveis do nível inicial do Google Cloud. A ferramenta também ganhou uma aba para ver e editar os dados guardados no Firestore e uma aba de estatísticas com visitas, taxa de erros, origem do tráfego, tipo de aparelho e país dos usuários. As novidades estão sendo liberadas aos poucos.",
+          "para_quem": "Para quem cria protótipos e pequenos aplicativos com IA no Google AI Studio e quer colocar mais projetos no ar para testar com usuários reais.",
+          "como_usar": "Abra um projeto na área Build do AI Studio e publique pelo botão de publicação. Depois, acompanhe a aba Analytics para ver se as pessoas estão usando e onde o app dá erro. Na aba Database os documentos abrem só para leitura, o que evita alterações por engano; edite com cuidado, porque os dados são os do app publicado.",
+          "fontes": [
+            {
+              "nome": "Google for Developers",
+              "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+              "data": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-15",
       "publicar_em": "2026-12-15T12:00:00Z",
