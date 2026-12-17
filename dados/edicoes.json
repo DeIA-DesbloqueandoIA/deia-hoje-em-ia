@@ -1,6 +1,73 @@
 {
-  "atualizado_em": "2026-12-16T10:39:14Z",
+  "atualizado_em": "2026-12-17T10:40:50Z",
   "edicoes": [
+    {
+      "data": "2026-12-17",
+      "publicar_em": "2026-12-17T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-17-google-ftc-criancas",
+          "nivel": "ini",
+          "tema": "Regulação",
+          "titulo": "Google paga US$ 1 bilhão e dá a escolas o direito de desligar a IA",
+          "texto": "A FTC, órgão de defesa do consumidor dos Estados Unidos, anunciou nesta quarta-feira (16) que o Google vai pagar US$ 1 bilhão em um acordo, o maior valor já cobrado por violar a lei americana de privacidade infantil. Segundo a FTC, o Google ligou o Gemini por padrão para crianças menores de 13 anos sem avisar direito os pais e as escolas nem pedir o consentimento deles. Pelo acordo, que ainda precisa ser aprovado por um juiz, o Google terá de oferecer aos pais um botão para ligar e desligar o Gemini e uma versão da busca sem os recursos de IA. No mesmo dia, o Google anunciou que escolas do mundo todo poderão escolher, nos próximos meses, uma busca sem AI Overviews, Modo IA e Lens, e que os pais poderão aplicar a mesma opção pelo Family Link.",
+          "muda": "Mesmo sendo um caso americano, as novas opções do Google valem para escolas de outros países e para contas de crianças gerenciadas pelo Family Link. Se você é mãe, pai ou trabalha em escola, vale acompanhar quando os controles chegarem e decidir, com calma, como a IA entra na rotina dos alunos.",
+          "fontes": [
+            {
+              "nome": "FTC",
+              "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+              "data": "2026-12-16"
+            },
+            {
+              "nome": "Google",
+              "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+              "data": "2026-12-16"
+            },
+            {
+              "nome": "CBS News",
+              "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+              "data": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-gemini-titanium",
+          "nivel": "int",
+          "tema": "Segurança",
+          "titulo": "Google lança o Gemini Titanium, IA para caçar falhas de segurança",
+          "texto": "O Google apresentou nesta quarta-feira (16) o Gemini Titanium, um modelo feito para defesa digital: ele procura falhas em sistemas, testa invasões autorizadas e sugere correções. Segundo o Google, em testes com a equipe de segurança do Chrome ele encontrou 140 falhas que ninguém conhecia, e cinco pesquisadores relataram mais de 100 falhas inéditas em 48 horas, todas comunicadas aos responsáveis antes de qualquer divulgação. Por ser uma ferramenta poderosa nas mãos erradas, o acesso é restrito a organizações aprovadas, como operadores de infraestrutura crítica, governos aliados e empresas autorizadas de testes de invasão. O preço anunciado é de US$ 6 por milhão de tokens de entrada e US$ 30 por milhão de saída.",
+          "muda": "Quem não trabalha com segurança não vai usar o Titanium diretamente, mas vai sentir o efeito: ferramentas assim aceleram a descoberta de falhas, dos dois lados. Na prática, o conselho fica ainda mais importante: aceite as atualizações do navegador, do celular e dos sistemas da empresa assim que aparecerem, porque é por elas que as correções chegam.",
+          "fontes": [
+            {
+              "nome": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "data": "2026-12-16"
+            },
+            {
+              "nome": "Wiz",
+              "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
+              "data": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-gemini-decision-2",
+          "nivel": "dev",
+          "tema": "Programação",
+          "titulo": "Gemini Decision 2 responde perguntas de sim ou não por centavos",
+          "texto": "O Google DeepMind lançou nesta terça-feira (15) o Gemini Decision 2, um modelo que não escreve textos: ele recebe um conteúdo e devolve, em um único passo, a probabilidade de cada resposta para perguntas fixas, como sim ou não, múltipla escolha ou notas por critério. Ele aceita texto, imagem, áudio, vídeo e PDF, com até 256 mil tokens por pedido, e o Google informa tempo de resposta de 120 a 170 milissegundos. O preço é de US$ 0,10 por milhão de tokens de entrada, sem cobrança pela saída, e há uma faixa sem custo no Google AI Studio para testes.",
+          "para_quem": "Para desenvolvedores que precisam classificar muitos itens, conferir documentos contra uma lista de critérios ou decidir qual ferramenta um agente deve chamar, sem pagar o custo de um modelo que gera texto.",
+          "como_usar": "Teste no Google AI Studio ou pela API usando o código de modelo gemini-decision-2. Mande o conteúdo uma vez e várias perguntas no mesmo pedido, já que a entrada compartilhada é cobrada uma vez só. Quem já usa a primeira versão deve seguir o guia de migração do Google. Na versão para empresas, o Gemini for business, o modelo ainda está em prévia pública.",
+          "fontes": [
+            {
+              "nome": "Google DeepMind",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+              "data": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-16",
       "publicar_em": "2026-12-16T12:00:00Z",
