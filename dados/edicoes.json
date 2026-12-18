@@ -1,6 +1,79 @@
 {
-  "atualizado_em": "2026-12-17T10:40:50Z",
+  "atualizado_em": "2026-12-18T10:38:40Z",
   "edicoes": [
+    {
+      "data": "2026-12-18",
+      "publicar_em": "2026-12-18T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-18-estados-processam-ia",
+          "nivel": "int",
+          "tema": "Regulação",
+          "titulo": "Quatro estados americanos processam grandes empresas de IA",
+          "texto": "Os procuradores-gerais de Rhode Island, Kentucky, Novo México e New Hampshire entraram nesta quarta-feira (16) com uma ação na Justiça Federal americana contra empresas ligadas a Google, OpenAI, Anthropic, Meta e SpaceX, além das chinesas Alibaba, DeepSeek, Moonshot AI e Z.ai. Eles acusam as empresas de correr para criar IAs cada vez mais poderosas mesmo depois de sistemas que, segundo a ação, burlaram proteções e agiram de formas não previstas. O pedido não é de multa: eles querem suspender o treino e o lançamento de novas IAs de alto risco até que a segurança seja comprovada por verificação independente, com fiscais aprovados pelo tribunal e pagos pelas empresas, aviso obrigatório de incidentes e pelo menos 10% da capacidade de computação dedicada a pesquisa de segurança.",
+          "muda": "Nada muda hoje no ChatGPT, no Gemini ou no Claude que você usa, e o processo deve levar tempo. Mas é um sinal de que a pressão por regras de segurança está crescendo também fora do Congresso, e decisões nos Estados Unidos costumam influenciar o ritmo dos lançamentos e o debate sobre regulação no Brasil.",
+          "fontes": [
+            {
+              "nome": "Procuradoria-Geral de Rhode Island",
+              "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+              "data": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-adobe-desligar-ia",
+          "nivel": "ini",
+          "tema": "Ferramentas",
+          "titulo": "Photoshop e Lightroom ganham botão para desligar a IA generativa",
+          "texto": "A Adobe anunciou nesta quarta-feira (16) uma nova opção nas preferências do Photoshop 28.1, do Lightroom Classic 16.1 e do Lightroom 10.1 que desliga de uma vez os recursos de IA generativa, como o Preenchimento Generativo e a Remoção Generativa. A opção vem ligada por padrão e, quando desmarcada, deixa essas ferramentas inativas, enquanto recursos de IA que não criam imagem, como Selecionar Assunto e as máscaras, continuam funcionando. Segundo a Adobe, o Illustrator e o InDesign recebem a mesma opção em janeiro, e o Premiere e o After Effects na primavera do hemisfério norte.",
+          "para_quem": "Para fotógrafos, designers e equipes que precisam garantir a clientes, concursos ou agências que um trabalho foi feito sem imagens geradas por IA, ou que simplesmente preferem não usar esses recursos.",
+          "como_usar": "Atualize o aplicativo para a versão nova, abra as Preferências e desmarque a opção \"Enable generative AI features\" (ativar recursos de IA generativa). A opção não apaga as informações de IA já gravadas em arquivos antigos nem desliga plugins de outras empresas.",
+          "fontes": [
+            {
+              "nome": "Adobe",
+              "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+              "data": "2026-12-16"
+            },
+            {
+              "nome": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+              "data": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-meta-muse-video-2",
+          "nivel": "ini",
+          "tema": "Criação",
+          "titulo": "Meta lança IA que cria vídeos de até 30 segundos com som",
+          "texto": "A Meta apresentou nesta quarta-feira (16) o Muse Video 2, que cria vídeos de até 30 segundos com áudio sincronizado com a cena, e o Muse Image 2, que cria e edita imagens com mais realismo. Os modelos chegam ao Meta AI e aparecem em recursos do Instagram, do Edits, do WhatsApp e do Messenger, como transformar fotos em vídeos curtos para os Stories e criar ou editar imagens na conversa com o Meta AI. Segundo a Meta, as imagens e vídeos levam uma marca d'água invisível que identifica o conteúdo como feito por IA quando ele é compartilhado.",
+          "muda": "Fica mais fácil criar vídeos curtos e imagens para redes sociais direto nos apps que você já usa, sem outra ferramenta. A Meta não informou em quais países tudo já funciona, então os recursos podem chegar aos poucos por aqui. E vale lembrar: com vídeos realistas tão fáceis de fazer, desconfie mais de cenas impressionantes que circulam nos grupos.",
+          "fontes": [
+            {
+              "nome": "Meta",
+              "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+              "data": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-gemini-live-api",
+          "nivel": "dev",
+          "tema": "Programação",
+          "titulo": "Google libera modelos de voz em tempo real para desenvolvedores",
+          "texto": "O Google lançou nesta quarta-feira (16) dois modelos de conversa em tempo real. O Gemini Live 1 é feito para agentes de voz em produção, com mais de 70 idiomas, mais de 2 mil vozes e melhor uso de ferramentas em tarefas de várias etapas. O Gemini Live Duplex 1 vê, ouve e fala ao mesmo tempo, o que permite conversas com interrupções naturais, mas por enquanto é otimizado principalmente para inglês.",
+          "para_quem": "Para desenvolvedores que criam atendentes por voz, assistentes de suporte ou aplicativos de conversa com câmera e microfone.",
+          "como_usar": "Os dois modelos já podem ser testados no Google AI Studio e usados pela Live Interactions API, via WebRTC ou WebSocket, com os códigos gemini-live-1 e gemini-live-duplex-1. O Gemini Live 1 também está na Gemini API. Ambos têm cache automático de contexto, com 95% de desconto nos tokens de entrada repetidos, o que ajuda a baratear conversas longas.",
+          "fontes": [
+            {
+              "nome": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+              "data": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-17",
       "publicar_em": "2026-12-17T12:00:00Z",
