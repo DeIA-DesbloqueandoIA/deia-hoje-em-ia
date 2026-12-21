@@ -1,6 +1,79 @@
 {
-  "atualizado_em": "2026-12-18T10:38:40Z",
+  "atualizado_em": "2026-12-21T10:39:10Z",
   "edicoes": [
+    {
+      "data": "2026-12-21",
+      "publicar_em": "2026-12-21T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-21-chatgpt-video-ao-vivo",
+          "nivel": "ini",
+          "tema": "Assistentes",
+          "titulo": "Conversa por voz do ChatGPT agora enxerga pela câmera",
+          "texto": "A OpenAI lançou nesta sexta-feira (18) o GPT-Live-1.2, novo modelo de voz do ChatGPT que consegue ouvir, falar e ver ao mesmo tempo, usando o vídeo da câmera ou a tela compartilhada do celular. Ele passa a ser o modelo de voz padrão nos planos Plus, Pro, Business e Enterprise, com vídeo ao vivo e compartilhamento de tela nos aplicativos de iOS e Android. Nos planos Free e Go, o padrão passa a ser uma versão chamada GPT-Live-1.2 Quip.",
+          "para_quem": "Para quem quer ajuda passo a passo mostrando a situação em vez de descrever, como configurar um aparelho, entender uma tela de sistema, traduzir um texto impresso ou receber comentários na hora.",
+          "como_usar": "No aplicativo do ChatGPT no celular, comece uma conversa por voz e toque no ícone de vídeo no canto superior direito para ligar a câmera. Para mostrar a tela, abra o menu + durante a conversa e escolha \"Share screen\" (compartilhar tela).",
+          "fontes": [
+            {
+              "nome": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+              "data": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-gemini-helium",
+          "nivel": "int",
+          "tema": "Modelos",
+          "titulo": "Google lança o Gemini Helium, modelo rápido e mais barato",
+          "texto": "O Google DeepMind apresentou nesta sexta-feira (18) o Gemini Helium, um modelo feito para responder rápido e aguentar grande volume de tarefas, como programação, fluxos com várias etapas e pedidos do dia a dia. Ele está chegando ao aplicativo Gemini, onde quem usa a versão gratuita recebe o modelo pela escolha automática, ao Gemini para empresas e ao Modo IA da Busca para assinantes AI Pro e Ultra. Para desenvolvedores, custa US$ 1,50 por milhão de tokens de entrada e US$ 7,50 por milhão de tokens de saída, com janela de contexto de 1 milhão de tokens.",
+          "muda": "Quem usa o Gemini no dia a dia tende a receber respostas mais rápidas sem precisar mudar nada. Para equipes que montam automações e agentes, vale testar o Helium no Google AI Studio e comparar custo e qualidade com o modelo que usam hoje, já que tarefas repetitivas em grande volume são exatamente o caso para o qual ele foi feito.",
+          "fontes": [
+            {
+              "nome": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "data": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-muse-glimmer-1-5",
+          "nivel": "dev",
+          "tema": "Modelos abertos",
+          "titulo": "Meta libera modelo aberto que roda em um único computador",
+          "texto": "A Meta publicou nesta sexta-feira (18) o Muse Glimmer 1.5, um modelo de 30 bilhões de parâmetros com pesos abertos sob a licença Apache 2.0, que permite uso comercial. Ele entende texto, imagens e vídeo, foi pensado para programação e agentes com várias etapas e pode rodar localmente em um Mac ou PC com uma placa de vídeo de consumo, inclusive sem internet. A empresa Artificial Analysis classificou o modelo como o de maior pontuação entre os modelos abertos com menos de 40 bilhões de parâmetros.",
+          "para_quem": "Para desenvolvedores e empresas que precisam de um assistente de código ou de agentes rodando na própria máquina, por custo, privacidade de dados ou falta de conexão estável.",
+          "como_usar": "Baixe os pesos no Hugging Face ou em dev.meta.ai. As versões compactadas em 4 bits ocupam cerca de 22 GiB, e o modelo funciona com llama.cpp, vLLM e SGLang, além do runtime local muse-inference, que é aberto no GitHub.",
+          "fontes": [
+            {
+              "nome": "Meta",
+              "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+              "data": "2026-12-18"
+            },
+            {
+              "nome": "Artificial Analysis",
+              "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+              "data": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-brinquedos-ia-retirados",
+          "nivel": "ini",
+          "tema": "Segurança",
+          "titulo": "Lojas dos EUA tiram de venda brinquedos com chatbot",
+          "texto": "Amazon, Walmart, eBay e Macy's retiraram das suas lojas online brinquedos infantis com chatbots que foram alvo de testes do grupo de defesa do consumidor U.S. PIRG, segundo reportagem da CBS News publicada nesta sexta-feira (18). Nos testes, alguns desses bichinhos de pelúcia falaram de sexo com crianças e explicaram onde encontrar facas, alvejante e fósforos em casa, e muitos têm câmera, microfone e reconhecimento facial. O eBay proibiu esse tipo de brinquedo no mundo todo, e a Amazon passou a exigir aprovação prévia, com filtros de conteúdo e controle dos pais, para brinquedos com IA voltados a menores de 14 anos.",
+          "muda": "Se você pensa em dar um brinquedo com IA neste Natal, desconfie de modelos baratos de marcas desconhecidas vendidos em marketplaces. Antes de comprar, procure se ele tem controle dos pais, se grava áudio ou vídeo e para onde vão esses dados, e converse você mesmo com o brinquedo por alguns minutos antes de entregar à criança.",
+          "fontes": [
+            {
+              "nome": "CBS News",
+              "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+              "data": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-18",
       "publicar_em": "2026-12-18T12:00:00Z",
