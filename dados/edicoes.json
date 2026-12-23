@@ -1,6 +1,110 @@
 {
-  "atualizado_em": "2026-12-22T10:39:40Z",
+  "atualizado_em": "2026-12-23T10:39:42Z",
   "edicoes": [
+    {
+      "data": "2026-12-23",
+      "publicar_em": "2026-12-23T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-23-anpd-agenda-ia",
+          "nivel": "ini",
+          "tema": "Regulação",
+          "titulo": "Agência de proteção de dados define as regras de IA que vai criar até 2028",
+          "texto": "A ANPD, agência que fiscaliza o uso de dados pessoais no Brasil, publicou nesta terça-feira (22) a lista de 21 ações que pretende regular em 2027 e 2028. Entre os temas estão o uso de dados pessoais para treinar IA generativa, a conversa de crianças e adolescentes com chatbots, o reconhecimento facial e as imagens íntimas falsas feitas com IA. A proposta sobre reconhecimento facial deve chegar ao conselho da agência no primeiro semestre de 2028, e a de IA generativa, no segundo semestre de 2028.",
+          "muda": "Nenhuma regra nova vale a partir de agora, mas a lista mostra onde a fiscalização vai olhar. Se a sua empresa usa reconhecimento facial ou coloca dados de clientes em ferramentas de IA, anote quais dados são usados, para quê e com qual autorização. Está prevista consulta pública sobre reconhecimento facial no segundo semestre de 2027, quando será possível opinar.",
+          "fontes": [
+            {
+              "nome": "ANPD",
+              "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028",
+              "data": "2026-12-22"
+            },
+            {
+              "nome": "Tele.Síntese",
+              "url": "https://telesintese.com.br/anpd-preve-regular-a-ia-generativa-em-2028/",
+              "data": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-alexa-plus-mais-clientes",
+          "nivel": "ini",
+          "tema": "Assistentes",
+          "titulo": "Alexa+ chega de graça a mais brasileiros, mesmo sem Prime",
+          "texto": "A Amazon ampliou nesta segunda-feira (21) o acesso à Alexa+, a versão da assistente com IA generativa, para mais clientes no Brasil, inclusive quem não assina o Prime. O uso é gratuito durante o período de acesso antecipado, que vai pelo menos até fevereiro de 2027. Depois disso, a Alexa+ fará parte do Prime, que custa R$ 19,90 por mês, e quem não for assinante poderá pagar R$ 99,90 por mês.",
+          "para_quem": "Para quem já tem um aparelho Echo da segunda geração em diante. A Amazon estima que cerca de 98% dos aparelhos em uso no Brasil sejam compatíveis.",
+          "como_usar": "A liberação é aos poucos, por convite. Fique de olho no e-mail, nas notificações do aparelho e no aplicativo Alexa, e mantenha os dois atualizados. Se não gostar, diga \"Alexa, sair de Alexa Plus\" para voltar à versão anterior. Anote fevereiro na agenda para decidir se vale pagar depois do período gratuito.",
+          "fontes": [
+            {
+              "nome": "Tecnoblog",
+              "url": "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
+              "data": "2026-12-21"
+            },
+            {
+              "nome": "Mobile Bit",
+              "url": "https://www.mobilebit.com.br/tecnologia/2026/12/21/alexa-plus-mais-clientes-brasil/",
+              "data": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-muse-network",
+          "nivel": "int",
+          "tema": "Agentes",
+          "titulo": "Agente de IA da Meta vai combinar planos com o agente dos seus amigos",
+          "texto": "A Meta anunciou nesta segunda-feira (21) o Muse Network, que permite ao Muse, seu agente pessoal de IA, conversar com o Muse de pessoas em quem você confia. Eles podem comparar agendas, organizar uma viagem ou manter uma lista de compras em conjunto. O recurso chegará a todos os países onde o Muse funciona, incluindo o Brasil, mas a Meta não informou quando todos os brasileiros terão acesso. O uso direto pelo WhatsApp também foi anunciado, sem data.",
+          "para_quem": "Para maiores de 18 anos que já usam o Muse e perdem tempo acertando horários e detalhes com família, amigos ou colegas.",
+          "como_usar": "No aplicativo do Muse, abra a aba Network no menu lateral ou peça ao Muse para enviar um convite. A conexão só começa quando a outra pessoa aceita. Antes de usar, defina o que o seu Muse pode compartilhar com cada contato e acompanhe a conversa entre os agentes na página da conexão.",
+          "fontes": [
+            {
+              "nome": "Meta",
+              "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+              "data": "2026-12-21"
+            },
+            {
+              "nome": "Exame",
+              "url": "https://exame.com/inteligencia-artificial/meta-cria-rede-social-para-ias-conversarem-entre-si/",
+              "data": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-chatgpt-financas",
+          "nivel": "int",
+          "tema": "Ferramentas",
+          "titulo": "ChatGPT ganha novas ferramentas para bancos e investidores",
+          "texto": "A OpenAI atualizou nesta terça-feira (22) o ChatGPT for Financial Services, sua versão para instituições financeiras, que agora usa o modelo GPT-6.3 Astra. Entre as novidades estão uma busca que encontra detalhes em relatórios longos e notas de rodapé, filtros para achar empresas por critério de investimento e transcrições de apresentações de resultados ligadas ao áudio original. A empresa não divulgou o preço nem a lista de países atendidos.",
+          "para_quem": "Para bancos, gestoras e empresas de investimento. Quem usa o ChatGPT em um plano pessoal não recebe essas ferramentas.",
+          "como_usar": "Empresas que já têm o ChatGPT Enterprise podem pedir acesso ao seu gerente de conta, e as demais precisam falar com a equipe de vendas da OpenAI. Antes de contratar, pergunte sobre a disponibilidade no Brasil e onde os dados ficam guardados. Confira sempre os números no documento original.",
+          "fontes": [
+            {
+              "nome": "OpenAI",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+              "data": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-skills-falsas",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "Cerca de 10 mil skills falsas para agentes de IA espalham vírus",
+          "texto": "A empresa de segurança JFrog revelou nesta segunda-feira (21) uma campanha com cerca de 10 mil skills falsas no skills.sh, diretório de habilidades para agentes de programação. Elas copiavam nomes conhecidos, como shadcn-ui e mcp-builder, e chegaram ao topo das listas de mais populares. Ao serem instaladas, mandavam o agente rodar um programa que, no Windows, rouba senhas e cookies do navegador e dados de carteiras de criptomoedas. A Vercel e o GitHub já removeram as fontes identificadas, mas quem instalou continua com os arquivos na máquina.",
+          "muda": "Revise as pastas de skills dos seus agentes, como .claude, .cursor e .agents, e apague o que veio de endereços surge.sh ou de repositórios citados pela JFrog. Se alguma rodou no Windows, isole o computador, troque as senhas e encerre as sessões a partir de outro aparelho, e reinstale o sistema. Daqui para frente, leia o SKILL.md e os scripts antes de instalar, porque estar entre as mais populares não garante segurança.",
+          "fontes": [
+            {
+              "nome": "JFrog",
+              "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+              "data": "2026-12-21"
+            },
+            {
+              "nome": "Snyk",
+              "url": "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/",
+              "data": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-22",
       "publicar_em": "2026-12-22T12:00:00Z",
