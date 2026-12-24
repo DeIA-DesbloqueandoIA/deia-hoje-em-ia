@@ -1,6 +1,97 @@
 {
-  "atualizado_em": "2026-12-23T10:39:42Z",
+  "atualizado_em": "2026-12-24T10:40:14Z",
   "edicoes": [
+    {
+      "data": "2026-12-24",
+      "publicar_em": "2026-12-24T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-24-chatbots-lojas-falsas",
+          "nivel": "ini",
+          "tema": "Compras",
+          "titulo": "Chatbots podem indicar lojas falsas na hora da compra",
+          "texto": "Reportagem da Fast Company Brasil publicada nesta quarta-feira (23) alerta que assistentes de IA podem sugerir sites fraudulentos. Ela cita um estudo da Podqi, divulgado em novembro, que analisou 6.795 respostas do ChatGPT, do Gemini e do Perplexity sobre onde comprar produtos de 151 marcas. Em 9% das respostas apareceu pelo menos um site de risco, como imitação de marca, suspeita de falsificação ou página desativada. A Podqi vende serviços de proteção de marcas e testou apenas as versões usadas sem login.",
+          "muda": "Use a IA para comparar produtos, mas não compre direto pelo link que ela sugerir. Digite o endereço oficial da marca no navegador, desconfie de preço muito abaixo do normal e pesquise a reputação da loja, inclusive no Consumidor.gov.br. O cadeado do navegador e um CNPJ ativo, sozinhos, não garantem que a loja seja confiável.",
+          "fontes": [
+            {
+              "nome": "Fast Company Brasil",
+              "url": "https://fastcompanybrasil.com/tech/chatbots-ia-lojas-falsas-golpes-compras-online/",
+              "data": "2026-12-23"
+            },
+            {
+              "nome": "Podqi, estudo original",
+              "url": "https://podqi.com/research/ai-search-brand-risk",
+              "data": "2026-11-12"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-neon-chaves-pix",
+          "nivel": "ini",
+          "tema": "Segurança",
+          "titulo": "Dados de 471 mil chaves Pix de clientes do Neon foram expostos",
+          "texto": "O Banco Central informou na noite de terça-feira (22) que dados ligados a 471.843 chaves Pix de clientes do Neon foram expostos entre 1º de agosto e 27 de novembro. Entre eles estão nome, CPF, agência, número da conta e a própria chave. Segundo o Banco Central, senhas, saldos e extratos não foram expostos, e os dados não permitem movimentar dinheiro. O Neon diz que identificou consultas fora do padrão, mas contesta que tenha havido vazamento.",
+          "muda": "Quem foi afetado será avisado somente pelo aplicativo ou pelo internet banking da sua instituição. Ignore ligação, SMS, e-mail ou mensagem no WhatsApp sobre o assunto, mesmo que a pessoa saiba seu nome e seu CPF, porque golpistas podem usar esses dados para parecer que são do banco. Nunca passe senha nem código por esses canais.",
+          "fontes": [
+            {
+              "nome": "Tecnoblog",
+              "url": "https://tecnoblog.net/noticias/neon-sofre-vazamento-de-dados-de-471-mil-chaves-pix/",
+              "data": "2026-12-23"
+            },
+            {
+              "nome": "InfoMoney",
+              "url": "https://infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos",
+              "data": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-cloudflare-ataques-ia",
+          "nivel": "int",
+          "tema": "Segurança",
+          "titulo": "Ataques com agentes de IA miram os sites de teste das empresas",
+          "texto": "A Cloudflare, empresa de proteção de sites, afirma que os pedidos de socorro à sua equipe de resposta a ataques cresceram 3.000% desde 1º de dezembro. Segundo ela, criminosos usam agentes de IA para procurar as partes menos protegidas, como sites de teste e versões de prévia. A empresa não informou quantos chamados recebeu, então o percentual não mostra o tamanho real do problema.",
+          "muda": "Peça a quem cuida do site da sua empresa uma lista de todos os endereços que estão na internet, incluindo páginas antigas, de teste e de prévia. O que não é mais usado deve sair do ar, e o que é interno deve exigir login. Vale fazer isso antes do recesso, quando há menos gente acompanhando os sistemas.",
+          "fontes": [
+            {
+              "nome": "Cloudflare",
+              "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+              "data": "2026-12-22"
+            },
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+              "data": "2026-12-23"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-pymilvus-pypi",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "Versão adulterada do PyMilvus buscava senhas de ferramentas de IA",
+          "texto": "A versão 3.0.6 do PyMilvus, biblioteca oficial em Python do banco de dados vetorial Milvus, foi publicada com código malicioso na terça-feira (22). Ela ficou cerca de 30 minutos no PyPI, das 4h24 às 4h56 de Brasília, e já foi removida. O código procurava credenciais de nuvem e de ferramentas como Claude Code, Gemini CLI e OpenCode. Um erro no próprio código parece ter impedido o envio, e as empresas de segurança SafeDep e Socket não confirmaram nenhum roubo de dados.",
+          "muda": "Rode pip show pymilvus e confira também lockfiles, imagens de contêiner e caches. Se encontrar a 3.0.6, fixe a 3.0.5 e recrie o ambiente com o cache limpo. Procure nos logs de rede conexões com o IP 131.162.125.176: se houver alguma, trate a máquina como comprometida e troque todas as credenciais dela.",
+          "fontes": [
+            {
+              "nome": "SafeDep",
+              "url": "https://safedep.io/blog/pymilvus-pypi-compromise",
+              "data": "2026-12-22"
+            },
+            {
+              "nome": "Socket",
+              "url": "https://socket.dev/blog/pymilvus-compromise",
+              "data": "2026-12-22"
+            },
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+              "data": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-23",
       "publicar_em": "2026-12-23T12:00:00Z",
