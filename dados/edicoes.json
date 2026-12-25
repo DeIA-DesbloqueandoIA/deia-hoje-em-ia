@@ -1,6 +1,108 @@
 {
-  "atualizado_em": "2026-12-24T10:40:14Z",
+  "atualizado_em": "2026-12-25T10:40:54Z",
   "edicoes": [
+    {
+      "data": "2026-12-25",
+      "publicar_em": "2026-12-25T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-25-iphone-falha",
+          "nivel": "ini",
+          "tema": "Segurança",
+          "titulo": "Atualize o iPhone: falha pode ter sido usada em ataques",
+          "texto": "A Apple lançou na segunda-feira (21) o iOS 27.3.1, que corrige três falhas de segurança. Uma delas, na parte do sistema que cuida do backup, pode ter sido usada em um ataque muito sofisticado contra pessoas específicas, segundo a empresa. A Apple não disse quem foi atacado nem por quem. A falha foi relatada por uma pesquisadora da OpenAI e por um pesquisador do Citizen Lab, laboratório da Universidade de Toronto.",
+          "muda": "O alvo não foi o público em geral, mas a atualização vale para todos. No iPhone 11 ou mais novo, abra Ajustes, toque em Geral e depois em Atualização de Software, e instale a versão 27.3.1 ou mais recente. Aproveite para conferir também o iPad e os celulares da família e do trabalho.",
+          "fontes": [
+            {
+              "nome": "Apple",
+              "url": "https://support.apple.com/pt-br/150281",
+              "data": "2026-12-21"
+            },
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+              "data": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-oculos-meta-holanda",
+          "nivel": "ini",
+          "tema": "Privacidade",
+          "titulo": "Justiça da Holanda proíbe a venda dos óculos inteligentes da Meta",
+          "texto": "Um tribunal de Amsterdã mandou a Meta parar imediatamente de vender seus óculos com câmera na Holanda, em decisão provisória desta quinta-feira (24). Para a Justiça, eles parecem óculos comuns e a luz que avisa sobre a gravação é insuficiente, o que facilita filmar pessoas sem que elas percebam. A empresa também não pode usar gravações de moradores do país para treinar IA. A multa é de 100 mil euros por dia a partir de 18 de janeiro, com limite de 10 milhões de euros. A Meta discorda e vai recorrer.",
+          "muda": "A decisão vale só para a Holanda e não muda a venda no Brasil. Se você usa óculos com câmera, avise as pessoas antes de gravar e evite o uso em consultas, escolas, banheiros e vestiários. Se você cuida de uma empresa, vale definir desde já onde esse tipo de aparelho pode ou não ser usado, principalmente em reuniões e no atendimento a clientes.",
+          "fontes": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+              "data": "2026-12-24"
+            },
+            {
+              "nome": "Offlimits, uma das autoras da ação",
+              "url": "https://offlimits.nl/nieuws/rechter-verbiedt-verkoop-gluurbril-meta-in-nederland",
+              "data": "2026-12-24"
+            },
+            {
+              "nome": "O Povo",
+              "url": "https://opovo.com.br/noticias/mundo/2026/12/25/holanda-proibe-venda-de-oculos-inteligentes-da-meta.html",
+              "data": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-chatgpt-sons",
+          "nivel": "int",
+          "tema": "Criação",
+          "titulo": "ChatGPT agora cria efeitos sonoros e trilhas para vídeos",
+          "texto": "A OpenAI adicionou ao ChatGPT e ao Codex a criação de sons a partir de uma descrição em texto. Dá para gerar efeitos sonoros, som ambiente, música instrumental e fala, e indicar em que momento cada som deve entrar. O recurso não faz canções com vocal, não clona vozes e não edita áudios que você já tem. Todo áudio criado leva uma marca invisível que ajuda a identificar que ele foi feito por IA.",
+          "para_quem": "Para assinantes de qualquer plano pago do ChatGPT, a partir do Go, que produzem vídeos, apresentações, aulas ou jogos. O plano gratuito não tem acesso.",
+          "como_usar": "Use o ChatGPT no navegador ou no computador, no modo Work, porque o recurso ainda não aparece na lista do aplicativo de celular. Descreva o som, a duração e o momento, por exemplo: \"som de chuva leve por 10 segundos, com um trovão no segundo 6\". Ouça o resultado inteiro antes de publicar e confira os termos de uso se o vídeo for comercial.",
+          "fontes": [
+            {
+              "nome": "OpenAI",
+              "url": "https://deploymentsafety.openai.com/sound",
+              "data": "2026-12-23"
+            },
+            {
+              "nome": "The Next Web",
+              "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+              "data": "2026-12-24"
+            },
+            {
+              "nome": "Android Headlines",
+              "url": "https://www.androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html",
+              "data": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-glm-5-4",
+          "nivel": "dev",
+          "tema": "Modelos abertos",
+          "titulo": "Z.ai libera os pesos do GLM-5.4, com licença própria",
+          "texto": "A chinesa Z.ai publicou na quarta-feira (23), no Hugging Face, os pesos do GLM-5.4, modelo de 754 bilhões de parâmetros voltado a programação. Ele aceita texto, imagem, vídeo e arquivos, com contexto de 1 milhão de tokens, e responde em texto. A licença não é MIT nem Apache: empresas que oferecem modelos como serviço e faturam mais de US$ 1 bilhão em 12 meses precisam passar por uma análise de segurança da Z.ai antes do uso comercial.",
+          "muda": "Os arquivos somam cerca de 780 GB, então rodar por conta própria exige servidor com várias GPUs. Há suporte a vLLM e SGLang. Para a maioria das equipes, faz mais sentido testar por um provedor e comparar com o modelo atual em tarefas reais do seu repositório. Leia o arquivo LICENSE antes de colocar em produção e não envie dados de clientes sem checar onde o provedor os processa.",
+          "fontes": [
+            {
+              "nome": "Z.ai no Hugging Face",
+              "url": "https://huggingface.co/zai-org/GLM-5.4",
+              "data": "2026-12-23"
+            },
+            {
+              "nome": "Licença do GLM-5.4",
+              "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+              "data": "2026-12-23"
+            },
+            {
+              "nome": "Flavio Copes",
+              "url": "https://flaviocopes.com/glm-5-4/",
+              "data": "2026-12-23"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-24",
       "publicar_em": "2026-12-24T12:00:00Z",
