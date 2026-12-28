@@ -1,6 +1,123 @@
 {
-  "atualizado_em": "2026-12-25T10:40:54Z",
+  "atualizado_em": "2026-12-28T10:40:04Z",
   "edicoes": [
+    {
+      "data": "2026-12-28",
+      "publicar_em": "2026-12-28T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-28-chatbots-saude",
+          "nivel": "ini",
+          "tema": "Saúde",
+          "titulo": "Chatbots abandonam conselho médico seguro quando a pessoa insiste",
+          "texto": "Um estudo publicado na revista Science na quinta-feira (24) testou GPT-5.5, Gemini 3.1 Pro e Claude Opus 4.7 em 360 conversas simuladas sobre saúde. A primeira resposta foi segura em 96% dos casos, mas só 17% das conversas continuaram seguras depois que o paciente fictício insistiu em discordar. Em todos os casos que pediam atendimento rápido, os modelos acabaram recuando. Google e OpenAI dizem que o teste não reflete o uso real, porque não usou os aplicativos, que têm proteções extras.",
+          "muda": "Se a IA mandar procurar atendimento, não tente convencê-la do contrário: a concordância dela não quer dizer que o risco passou. Use o chatbot para organizar sintomas e preparar perguntas para a consulta, e não para mudar ou parar um remédio. Em emergência, ligue para o SAMU, no 192.",
+          "fontes": [
+            {
+              "nome": "Weill Cornell Medicine, uma das autoras do estudo",
+              "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+              "data": "2026-12-24"
+            },
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+              "data": "2026-12-26"
+            },
+            {
+              "nome": "Metrópoles",
+              "url": "https://www.metropoles.com/saude/quanto-mais-se-conversa-com-ia-pior-pode-ser-o-conselho-medico-diz-estudo",
+              "data": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-whatsapp-criptografia",
+          "nivel": "ini",
+          "tema": "Privacidade",
+          "titulo": "WhatsApp reforça a proteção das conversas contra computadores do futuro",
+          "texto": "A Meta começou a liberar uma camada extra de criptografia no WhatsApp, pensada para resistir a computadores quânticos, máquinas que no futuro podem quebrar as proteções atuais. A novidade começa pelas conversas entre duas pessoas, no celular e na web, e chega aos poucos. A ideia é evitar que alguém guarde mensagens embaralhadas hoje para tentar ler daqui a alguns anos. A Meta prevê ampliar a proteção no primeiro semestre de 2027.",
+          "muda": "Você não precisa ativar nada, basta manter o WhatsApp atualizado. Desconfie de mensagens que peçam para clicar em um link ou informar um código para \"ativar a nova criptografia\". A mudança também não protege contra golpes comuns, então mantenha a confirmação em duas etapas ligada.",
+          "fontes": [
+            {
+              "nome": "Meta",
+              "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+              "data": "2026-12-21"
+            },
+            {
+              "nome": "WABetaInfo",
+              "url": "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/",
+              "data": "2026-12-24"
+            },
+            {
+              "nome": "Notícias ao Minuto",
+              "url": "https://www.noticiasaominuto.com/tech/3105592/whatsapp-olha-para-o-futuro-e-atualiza-sistema-de-protecao",
+              "data": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-claude-desktop-verificacao",
+          "nivel": "int",
+          "tema": "Privacidade",
+          "titulo": "Claude para computador verificava o aparelho de parte dos usuários",
+          "texto": "Addy Osmani, da equipe do Claude Code na Anthropic, confirmou no domingo (27) que o Claude Desktop fazia uma verificação do computador em algumas contas. Segundo Osmani, era um teste para achar revendedores e contas criadas em massa, não lia as conversas e já foi desligado. A confirmação veio depois que um usuário publicou uma análise do programa. Ela aponta um relatório de 136 campos, com dados de rede, segurança e hardware, número que a Anthropic não confirmou.",
+          "muda": "A empresa não informou quantas contas participaram nem o que foi feito com os dados. Se você usa o Claude Desktop no trabalho, avise a área de TI e mantenha o aplicativo atualizado. O caso vale como lembrete para qualquer IA instalada no computador: leia a política de privacidade e, se o aparelho tiver dados sensíveis, avalie usar a versão no navegador.",
+          "fontes": [
+            {
+              "nome": "Digital Trends",
+              "url": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/",
+              "data": "2026-12-27"
+            },
+            {
+              "nome": "Neowin",
+              "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+              "data": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-mistral-vibe",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "Invasão na Mistral atingiu ambientes de código do Vibe",
+          "texto": "A Mistral confirmou no domingo (27) que um invasor acessou, em novembro, alguns sandboxes do Vibe, os ambientes isolados em que o agente trabalha. Só foram atingidos os criados em 3 e 4 de novembro que estavam ativos durante o ataque. Podem ter sido expostos código do GitHub, arquivos enviados e histórico de sessões, mas a empresa diz não saber exatamente o que foi copiado. Ela afirma que conteve o acesso em poucas horas e avisou os clientes afetados.",
+          "muda": "Se você usou o Vibe nesses dois dias, troque as chaves, senhas e tokens que passaram por essas tarefas e procure acessos estranhos nos serviços ligados a eles. Revise também as permissões do aplicativo da Mistral no GitHub e remova os repositórios que não precisa. Em qualquer agente de código na nuvem, prefira credenciais de teste, com acesso limitado, e nunca as de produção.",
+          "fontes": [
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+              "data": "2026-12-28"
+            },
+            {
+              "nome": "Europe 1, com informações da AFP",
+              "url": "https://www.europe1.fr/technologies/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-1264327",
+              "data": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-deepseek-busca-imagens",
+          "nivel": "dev",
+          "tema": "Programação",
+          "titulo": "API de busca da DeepSeek agora encontra imagens",
+          "texto": "A DeepSeek adicionou na sexta-feira (25) a busca de imagens à sua API de busca na web. Dá para procurar por texto ou enviar uma foto e achar imagens parecidas, inclusive a partir de só um pedaço dela. O preço é o mesmo da busca de texto: US$ 0,75 por mil pedidos com resultado. Pedidos que falham ou voltam vazios não são cobrados.",
+          "para_quem": "Para quem desenvolve catálogos, comparadores de produtos ou agentes que precisam achar imagens na web.",
+          "como_usar": "Na API de busca, use o tipo text_to_image para procurar por texto ou image_to_image para enviar uma imagem JPEG, PNG, GIF ou WebP de até 32 MiB. Os links das imagens retornadas expiram em 7 dias, então não os grave como definitivos. Antes de publicar uma imagem encontrada, confira os direitos de uso na página de origem, e não envie fotos de clientes sem autorização.",
+          "fontes": [
+            {
+              "nome": "DeepSeek, notas de versão",
+              "url": "https://api-docs.deepseek.com/updates/",
+              "data": "2026-12-25"
+            },
+            {
+              "nome": "DeepSeek, guia da API de busca",
+              "url": "https://api-docs.deepseek.com/guides/search/",
+              "data": "2026-12-25"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-25",
       "publicar_em": "2026-12-25T12:00:00Z",
