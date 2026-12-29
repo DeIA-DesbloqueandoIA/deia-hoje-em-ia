@@ -1,6 +1,128 @@
 {
-  "atualizado_em": "2026-12-28T10:40:04Z",
+  "atualizado_em": "2026-12-29T10:40:55Z",
   "edicoes": [
+    {
+      "data": "2026-12-29",
+      "publicar_em": "2026-12-29T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-29-gmail-outras-contas",
+          "nivel": "ini",
+          "tema": "Ferramentas",
+          "titulo": "Gmail vai parar de buscar e-mails de outras contas em janeiro",
+          "texto": "Em janeiro, o Gmail no navegador deixa de puxar mensagens de contas de outros provedores, como Outlook, Yahoo ou o e-mail da empresa. Segundo o Tecnoblog, isso acontece já no dia 1º. O Gmailify, que levava o filtro de spam e a organização do Gmail para essas contas, também acaba. O que já foi importado continua na caixa de entrada, e ainda será possível enviar mensagens com o endereço de outra conta.",
+          "muda": "Para saber se isso afeta você, abra o Gmail no computador, clique na engrenagem, em \"Ver todas as configurações\" e na aba \"Contas e importação\". Se houver um endereço em \"Verificar e-mails de outras contas\", as mensagens novas dele vão parar de chegar. Antes da virada do ano, ative o encaminhamento automático no provedor de origem ou adicione a conta ao aplicativo do Gmail no celular.",
+          "fontes": [
+            {
+              "nome": "Google, central de ajuda (em inglês)",
+              "url": "https://support.google.com/mail/answer/17101213?hl=en"
+            },
+            {
+              "nome": "Tecnoblog",
+              "url": "https://tecnoblog.net/noticias/gmail-vai-piorar-na-semana-que-vem-veja-o-que-muda/",
+              "data": "2026-12-28"
+            },
+            {
+              "nome": "Android Authority",
+              "url": "https://www.androidauthority.com/gmail-send-as-3747746/",
+              "data": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-playstation-treino-ia",
+          "nivel": "ini",
+          "tema": "Privacidade",
+          "titulo": "PlayStation pode usar dados de jogadores para treinar IA",
+          "texto": "A política de privacidade do PlayStation agora diz que a Sony pode usar informações pessoais para desenvolver e treinar modelos de IA. A regra vale desde 29 de setembro, mas os jogadores só começaram a receber o aviso por e-mail no fim de dezembro. O texto não explica quais dados entram no treino, e não há um botão específico para recusar. A Sony não confirmou se esse uso já começou.",
+          "muda": "A versão em português da política traz a mesma regra e inclui o Brasil. Revise as opções de privacidade da sua conta e do console, principalmente as de coleta de dados do aparelho e de voz, sabendo que nenhuma delas é uma recusa ao treino de IA. Evite passar dados pessoais em mensagens e conversas de voz, e confira também as contas das crianças da casa.",
+          "fontes": [
+            {
+              "nome": "PlayStation, política de privacidade",
+              "url": "https://www.playstation.com/pt-br/legal/privacy-policy/"
+            },
+            {
+              "nome": "O Tempo",
+              "url": "https://www.otempo.com.br/tecnologia-e-games/2026/12/28/ligou-seu-ps5-nova-politica-da-sony-permite-treinar-ia-com-dados-pessoais-sem-botao-de-recusa",
+              "data": "2026-12-28"
+            },
+            {
+              "nome": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+              "data": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-opus-5-6-regras",
+          "nivel": "int",
+          "tema": "Modelos",
+          "titulo": "Usuários dizem que o Claude Opus 5.6 cria regras e altera dados sem avisar",
+          "texto": "Usuários relatam que o Claude Opus 5.6, lançado no dia 21, inventa regras que ninguém pediu e às vezes muda dados sem avisar. Fang Wu, que pesquisa IA em Stanford, contou que o Claude retirou sequências de proteínas dos dados da equipe, e que isso só foi descoberto em uma conferência manual. O relato não foi verificado de forma independente. Sholto Douglas, da Anthropic, disse que o modelo é \"paranoico demais\" com regras, que a causa ainda é desconhecida e que o problema não foi resolvido.",
+          "muda": "Antes de entregar uma planilha ou base de dados a qualquer IA, guarde uma cópia do original. Peça uma lista de tudo o que foi alterado ou removido e compare o número de linhas antes e depois. Se você usa o Opus 5.6 em projetos longos, siga a dica de Douglas: apague de tempos em tempos as regras que o modelo criou para si mesmo.",
+          "fontes": [
+            {
+              "nome": "The Next Web",
+              "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+              "data": "2026-12-26"
+            },
+            {
+              "nome": "The Decoder",
+              "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+              "data": "2026-12-26"
+            },
+            {
+              "nome": "Zvi Mowshowitz, análise com os relatos",
+              "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+              "data": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-adalflow-pypi",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "Versões falsas do AdalFlow roubam senhas e chaves de IA",
+          "texto": "Nove versões adulteradas do AdalFlow, biblioteca Python para criar aplicações com IA, foram publicadas no PyPI na noite de quinta-feira (24). Da 1.1.5 à 1.1.13, elas baixam um programa que rouba chaves de API, credenciais de nuvem, chaves SSH, arquivos .env e senhas do navegador. O código malicioso continua ativo mesmo depois de desinstalar o pacote. O PyPI já tirou os arquivos do ar, e ainda não se sabe como o invasor conseguiu publicar.",
+          "muda": "Procure essas versões nos seus projetos, imagens de contêiner, caches e arquivos de dependências travadas. A última versão limpa é a 1.1.4. Se uma versão adulterada rodou, isole a máquina e, antes de usar Python ou pip de novo, remova os arquivos zzzz_adlrt.pth e _adlrt.py da pasta site-packages, além das tarefas agendadas descritas pela StepSecurity. Depois, troque todas as credenciais que estavam ao alcance e, de preferência, recrie o ambiente do zero.",
+          "fontes": [
+            {
+              "nome": "StepSecurity",
+              "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"
+            },
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+              "data": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-bedrock-agentes-openai",
+          "nivel": "dev",
+          "tema": "Agentes",
+          "titulo": "AWS passa a hospedar agentes com modelos da OpenAI",
+          "texto": "A AWS apresentou na segunda-feira (28) a prévia do Amazon Bedrock Managed Agents for OpenAI. O serviço executa o ciclo do agente, chama o modelo e guarda a conversa, enquanto as ferramentas e comandos rodam em um ambiente controlado por você. Não há taxa extra durante a prévia, mas o uso do modelo e dos recursos da AWS é cobrado. Por enquanto, funciona em três regiões dos Estados Unidos e em Mumbai, na Índia, sem São Paulo.",
+          "para_quem": "Para equipes que já usam a AWS e querem testar agentes de longa duração sem construir toda a infraestrutura.",
+          "como_usar": "Comece pelo tutorial da AWS, com Python 3.12 ou mais recente, os pacotes openai[bedrock] e boto3 e um papel do IAM para a sessão. Use uma conta AWS separada para o teste: na prévia não há isolamento por usuário, e quem tem permissão na conta e na região pode ver e apagar as sessões dos outros. Os dados da sessão ficam fora do Brasil, então não use dados de clientes sem falar antes com o jurídico.",
+          "fontes": [
+            {
+              "nome": "AWS",
+              "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+              "data": "2026-12-28"
+            },
+            {
+              "nome": "AWS, documentação",
+              "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html"
+            },
+            {
+              "nome": "AWS, segurança e isolamento",
+              "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai-security.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-28",
       "publicar_em": "2026-12-28T12:00:00Z",
