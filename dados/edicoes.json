@@ -1,6 +1,122 @@
 {
-  "atualizado_em": "2026-12-29T10:40:55Z",
+  "atualizado_em": "2026-12-30T10:40:02Z",
   "edicoes": [
+    {
+      "data": "2026-12-30",
+      "publicar_em": "2026-12-30T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-30-nudez-falsa-crime",
+          "nivel": "ini",
+          "tema": "Regulação",
+          "titulo": "Projeto que torna crime a nudez falsa feita com IA avança na Câmara",
+          "texto": "A Comissão de Constituição e Justiça da Câmara aprovou o projeto que transforma em crime criar, divulgar ou vender nudez e conteúdo sexual feitos com IA sem autorização da pessoa. A votação foi no dia 15, e a Câmara detalhou o texto na terça-feira (29). A pena prevista é de 2 a 6 anos de prisão, mais multa, e aumenta se a vítima for menor de idade ou se o autor tiver ou já tiver tido uma relação íntima com ela. Ainda não é lei: falta a votação no Plenário da Câmara e no Senado.",
+          "muda": "O texto também pune quem compra, guarda ou compartilha esse material, então não repasse, nem para alertar outras pessoas. Se acontecer com você ou com alguém próximo, não apague o conteúdo, guarde os links das publicações, registre boletim de ocorrência e peça a remoção à plataforma. Só o print pode não bastar como prova.",
+          "fontes": [
+            {
+              "nome": "Agência Câmara",
+              "url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
+              "data": "2026-12-29"
+            },
+            {
+              "nome": "Correio, o que fazer se você for vítima",
+              "url": "https://www.correio24horas.com.br/brasil/imagens-falsas-com-ia-saiba-o-que-fazer-se-voce-for-vitima-de-nudez-e-adulteracoes-nas-redes-0126",
+              "data": "2026-01-08"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-nothing-ear-note",
+          "nivel": "ini",
+          "tema": "Aparelhos",
+          "titulo": "Fone que grava e resume reuniões com IA é liberado para venda no Brasil",
+          "texto": "A Anatel homologou o Nothing Ear (note), fone de ouvido com um gravador dentro do estojo. O aplicativo Essential, que já tem versão em português, transcreve a conversa, identifica quem falou e faz um resumo. O aparelho já pode ser vendido no Brasil, mas ainda não encontramos preço nem data de lançamento por aqui. Nos Estados Unidos, custa US$ 199.",
+          "para_quem": "Para quem faz muitas reuniões presenciais ou entrevistas e perde tempo passando anotações a limpo.",
+          "como_usar": "Antes de comprar, some o custo do aplicativo: o plano gratuito transcreve 300 minutos por mês, cerca de cinco horas, e os pagos custam a partir de US$ 69,99 por ano nos Estados Unidos. A gravação funciona sem internet, mas a IA processa o áudio na nuvem. Por isso, avise e peça o consentimento de todos antes de gravar, e confira as regras da empresa para assuntos confidenciais.",
+          "fontes": [
+            {
+              "nome": "Tecnoblog",
+              "url": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/",
+              "data": "2026-12-29"
+            },
+            {
+              "nome": "9to5Google",
+              "url": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
+              "data": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-google-codigo-gemini",
+          "nivel": "int",
+          "tema": "Segurança",
+          "titulo": "Invasor copiou código de dois modelos Gemini, diz o Google",
+          "texto": "O Google revelou na terça-feira (29) que um invasor entrou em um ambiente de testes na nuvem nos dias 24 e 25 de dezembro. Ele copiou código de versões do Gemini 4 Hydrogen e do Gemini 4 Carbon, usando uma falha ligada à credencial de um funcionário. A empresa diz que bloqueou o acesso e que não há sinais de alteração nos modelos nem de acesso a dados de clientes e usuários. O comunicado não esclarece se os pesos, a parte que permite rodar uma cópia do modelo, também foram levados.",
+          "muda": "Pelo que o Google informou, você não precisa trocar a senha nem parar de usar o Gemini. Desconfie de e-mails que usem o caso para pedir login ou \"verificação\" da conta. Para empresas, fica a lição: ambientes de teste precisam da mesma proteção dos sistemas principais, então revise quem tem acesso e desative credenciais que ninguém mais usa.",
+          "fontes": [
+            {
+              "nome": "Google",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "data": "2026-12-29"
+            },
+            {
+              "nome": "The Next Web",
+              "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+              "data": "2026-12-29"
+            },
+            {
+              "nome": "Android Authority",
+              "url": "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838/",
+              "data": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-codex-previa-ios",
+          "nivel": "dev",
+          "tema": "Programação",
+          "titulo": "Codex mostra a prévia de aplicativos de iPhone sem precisar de um Mac",
+          "texto": "A OpenAI liberou na segunda-feira (28) prévias ao vivo de aplicativos de iPhone e iPad no Codex Cloud. Você descreve o aplicativo no ChatGPT, testa a prévia ao lado da conversa e pede ajustes. A prévia roda no navegador e aceita só uma parte do SwiftUI, a ferramenta da Apple para criar telas. Para gerar, assinar e instalar o aplicativo de verdade, ainda é preciso um Mac com Xcode.",
+          "para_quem": "Para quem quer testar rápido uma ideia de aplicativo ou mostrar um protótipo a um cliente. É preciso ter o plano Plus, Pro ou Business do ChatGPT, com acesso ao Codex Cloud.",
+          "como_usar": "No aplicativo do ChatGPT para iPhone, abra o Codex, escolha um ambiente na nuvem e descreva a tela que você quer. Comece por um fluxo simples e, antes de prometer prazo, confira no Xcode se tudo funciona fora da prévia.",
+          "fontes": [
+            {
+              "nome": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+              "data": "2026-12-28"
+            },
+            {
+              "nome": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+              "data": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-litellm-chaves",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "Invasores miram o LiteLLM para roubar chaves de IA das empresas",
+          "texto": "A empresa de segurança Lupovis descreveu dois grupos que atacam o LiteLLM, programa que centraliza o acesso de uma empresa a vários modelos de IA. Em um dos casos, o invasor entrou pelo site de uma empresa turca, pegou a chave mestra e criou uma chave com limite de gasto de US$ 1 milhão. Nove chaves de serviços como OpenAI, Anthropic e Gemini ainda funcionavam quando foram testadas. Além disso, em 18 de dezembro, o LiteLLM publicou cinco alertas de falhas, duas delas críticas.",
+          "muda": "Atualize para a versão 1.108.33, 1.112.9, 1.113.7 ou 1.114.1, conforme a sua linha, ou para uma mais nova. A 1.114.0 continua vulnerável. Tire o painel e as rotas de administração da internet, use uma LITELLM_SALT_KEY diferente da chave mestra e procure chaves virtuais que ninguém da equipe criou. Se houver suspeita de vazamento, revogue as chaves direto na OpenAI, na Anthropic e nos outros provedores, porque trocar só no LiteLLM não invalida a cópia roubada.",
+          "fontes": [
+            {
+              "nome": "Lupovis",
+              "url": "https://www.lupovis.io/blog/litellm-gateways-ai-provider-keys-two-crews",
+              "data": "2026-12-21"
+            },
+            {
+              "nome": "The Hacker News, os ataques",
+              "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+            },
+            {
+              "nome": "The Hacker News, as falhas e correções",
+              "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-29",
       "publicar_em": "2026-12-29T12:00:00Z",
