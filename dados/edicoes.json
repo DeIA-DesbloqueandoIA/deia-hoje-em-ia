@@ -1,6 +1,119 @@
 {
-  "atualizado_em": "2026-12-30T10:40:02Z",
+  "atualizado_em": "2026-12-31T10:40:34Z",
   "edicoes": [
+    {
+      "data": "2026-12-31",
+      "publicar_em": "2026-12-31T12:00:00Z",
+      "posts": [
+        {
+          "id": "2026-12-31-iphone-p7",
+          "nivel": "ini",
+          "tema": "Segurança",
+          "titulo": "Vírus infecta milhares de iPhones desatualizados por sites falsos de séries e livros",
+          "texto": "A empresa de segurança iVerify encontrou milhares de iPhones infectados em mais de 90 países por um programa que rouba senhas salvas, notas, imagens do WhatsApp e dados de carteiras de criptomoedas. A infecção acontece ao visitar sites falsos de novelas curtas, livros e streaming em um iPhone sem as correções mais recentes. O Brasil não aparece entre os países citados com aparelhos infectados, mas três dos sites analisados tinham tema brasileiro.",
+          "muda": "Abra Ajustes, toque em Geral e em Atualização de Software. Instale o iOS 27.3.1 ou, se o aparelho não aceitar o iOS 27, a versão 18.7.13. Modelos mais antigos têm as versões 16.7.16 e 15.8.8. Se você suspeita que foi atingido, atualize primeiro e depois troque as senhas salvas no iPhone, porque atualizar não desfaz o que já foi roubado.",
+          "fontes": [
+            {
+              "nome": "iVerify",
+              "url": "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos",
+              "data": "2026-12-29"
+            },
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+              "data": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-claude-celular",
+          "nivel": "ini",
+          "tema": "Privacidade",
+          "titulo": "Claude para celular também tinha código que verificava o aparelho",
+          "texto": "A Anthropic admitiu que os aplicativos do Claude para Android e iPhone tinham um código parecido com o da verificação secreta feita no computador, que mostramos na segunda-feira (28). A empresa diz que ele foi desligado, que os dados estão sendo apagados e que o código sairá nas próximas atualizações. No computador, o teste rodou de 15 a 27 de dezembro em menos de 10% das contas pessoais e, segundo a Anthropic, não leu conversas nem documentos. A empresa não detalhou o que foi coletado nos celulares.",
+          "muda": "Você não precisa fazer nada para que os dados sejam apagados. Mantenha o Claude atualizado no celular e no computador, onde a versão 20.3155.2 do canal padrão já vem sem o teste. Se você usa uma conta pessoal do Claude em um computador do trabalho, avise a área de TI, porque ele pode ter sido incluído.",
+          "fontes": [
+            {
+              "nome": "Anthropic, central de ajuda (em inglês)",
+              "url": "https://support.claude.com/en/articles/19289096"
+            },
+            {
+              "nome": "Tecnoblog",
+              "url": "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/",
+              "data": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-qwen-image-3-5",
+          "nivel": "int",
+          "tema": "Imagens",
+          "titulo": "Nova IA de imagens da Alibaba promete editar sem estragar o resto da foto",
+          "texto": "A Alibaba lançou o Qwen-Image-3.5, modelo que cria e edita imagens. Segundo a empresa, ele mantém os detalhes mesmo depois de mais de 100 edições seguidas, combina até 10 imagens de referência e entrega arquivos com fundo transparente. Cada imagem gerada custa US$ 0,012 em resolução 1K e US$ 0,024 em 2K, e cada imagem enviada como referência custa US$ 0,008. Ainda não há testes independentes que confirmem as promessas.",
+          "para_quem": "Para quem produz muitas imagens de produtos, anúncios ou catálogos e tem apoio técnico, já que o acesso é pela API, a conexão usada por programadores.",
+          "como_usar": "Peça a quem cuida da parte técnica um teste no QwenCloud ou no Alibaba Cloud Model Studio, com o modelo qwen-image-3.5. Use a foto de um produto seu, faça umas dez edições seguidas e compare a última com a original, olhando logotipo, cor e texto. Não envie fotos de clientes sem autorização.",
+          "fontes": [
+            {
+              "nome": "QwenCloud, página do modelo",
+              "url": "https://www.qwencloud.com/models/qwen-image-3.5"
+            },
+            {
+              "nome": "The Decoder",
+              "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+              "data": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-opus-5-6-retencao",
+          "nivel": "int",
+          "tema": "Privacidade",
+          "titulo": "Claude Opus 5.6 guarda dados de empresas por 30 dias, e clientes reclamam",
+          "texto": "Empresas que tinham acordo para a Anthropic não guardar nada do que enviam ao Claude descobriram que ele não vale automaticamente para o Opus 5.6, lançado no dia 21. Por padrão, perguntas e respostas ficam guardadas por 30 dias, inclusive quando o modelo é usado pela Amazon, pelo Google ou pela Microsoft. A Anthropic diz que precisa disso para perceber ataques divididos em vários pedidos. Parte das empresas pode conseguir uma exceção, mas depende de aprovação.",
+          "muda": "Se a sua empresa promete a clientes que a IA não guarda dados, confira qual modelo está em uso antes de migrar para o Opus 5.6. O Opus 5.5 continua com as regras anteriores. Para usar o novo sem retenção, fale com o seu contato na Anthropic ou no provedor de nuvem. Para quem usa os planos pessoais do Claude, essa mudança não altera nada.",
+          "fontes": [
+            {
+              "nome": "Anthropic, regras de retenção (em inglês)",
+              "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+            },
+            {
+              "nome": "The Next Web",
+              "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+              "data": "2026-12-30"
+            },
+            {
+              "nome": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+              "data": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-nist-p256-2027",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "Estados Unidos marcam para o fim de 2027 a aposentadoria de P-256 e Ed25519",
+          "texto": "O NIST, órgão americano que define padrões de criptografia, passou a tratar P-256 e Ed25519 como obsoletos e não vai mais aceitá-los em novas assinaturas e trocas de chaves depois de 31 de dezembro de 2027. RSA e P-384 ficam obsoletos após 2028 e deixam de ser aceitos em 2033. Na quarta-feira (30), a NSA, a CISA e outras agências pediram urgência na troca, citando descobertas matemáticas feitas por laboratórios de IA dos Estados Unidos. O comunicado não descreve nenhum ataque a sistemas em uso.",
+          "muda": "As datas são regras do NIST, não uma lei brasileira, mas podem chegar a você por contratos, certificações e fornecedores. Procure P-256 e Ed25519 em certificados, chaves SSH, tokens JWT e assinatura de pacotes, e separe o que cria assinaturas novas do que só confere as antigas. Resolva já o que ainda usa DSA, os grupos Diffie-Hellman 22, 23 e 24 ou criptografia de pareamento. Nos projetos novos, planeje ML-KEM para troca de chaves e ML-DSA para assinaturas.",
+          "fontes": [
+            {
+              "nome": "NIST, calendário de transição",
+              "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
+            },
+            {
+              "nome": "NSA",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+              "data": "2026-12-30"
+            },
+            {
+              "nome": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+              "data": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-30",
       "publicar_em": "2026-12-30T12:00:00Z",
