@@ -1,6 +1,130 @@
 {
-  "atualizado_em": "2026-12-30T10:40:02Z",
+  "atualizado_em": "2027-01-01T10:40:23Z",
   "edicoes": [
+    {
+      "data": "2027-01-01",
+      "publicar_em": "2027-01-01T12:00:00Z",
+      "posts": [
+        {
+          "id": "2027-01-01-bancos-ataques",
+          "nivel": "ini",
+          "tema": "Segurança",
+          "titulo": "Bancos da Europa e da Ásia reforçam a segurança após onda de ataques",
+          "texto": "Bancos de vários países apertaram a segurança depois de uma série de ataques no fim de ano, segundo a agência Reuters. Alguns bancos da Bélgica e da Holanda restringiram o acesso pela internet, e o Bank of Valletta, de Malta, teve pagamentos interrompidos por três dias. A preocupação é que criminosos usem IA para achar e explorar falhas mais rápido, mas o uso de IA não foi confirmado em cada caso. As reportagens que lemos não citam bancos brasileiros.",
+          "muda": "Não é motivo para tirar o dinheiro do banco. Atualize o aplicativo e o celular, ative a confirmação em duas etapas e tenha um segundo meio de pagamento para o caso de o sistema ficar fora do ar. Desconfie de quem ligar ou mandar mensagem citando esses ataques para pedir senha, código ou transferência: desligue e procure o banco pelo aplicativo ou pelo número do cartão.",
+          "fontes": [
+            {
+              "nome": "Reuters, no Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
+              "data": "2026-12-30"
+            },
+            {
+              "nome": "Reuters, no La Jornada",
+              "url": "https://jornada.com.mx/noticia/2026/12/30/economia/ciberataques-con-ia-ponen-en-alerta-a-gobiernos-y-bancos-de-europa-y-asia",
+              "data": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-claude-celular-dados",
+          "nivel": "ini",
+          "tema": "Privacidade",
+          "titulo": "Claude para celular também tinha o teste que coletava dados do aparelho",
+          "texto": "A Anthropic informou que os aplicativos do Claude para iPhone e Android tinham um teste parecido com o que coletava dados do computador, assunto da nossa edição de 28 de dezembro. A empresa diz que desligou a coleta, está apagando os dados e vai tirar o código nas próximas atualizações. Ela não detalhou quantos celulares participaram. No computador, o teste rodou de 15 a 27 de dezembro em menos de 10% das contas pessoais. Segundo a Anthropic, o objetivo era achar contas falsas, e conversas e documentos não foram lidos.",
+          "muda": "Você não precisa fazer nada para os dados serem apagados. Deixe a atualização automática do Claude ligada no celular e confirme se o programa do computador está na versão mais recente. Quem usa o Claude no computador com Linux precisa atualizar por conta própria.",
+          "fontes": [
+            {
+              "nome": "Anthropic, central de ajuda (em inglês)",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+            },
+            {
+              "nome": "Tecnoblog",
+              "url": "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/",
+              "data": "2026-12-30"
+            },
+            {
+              "nome": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+              "data": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-detector-pangram",
+          "nivel": "int",
+          "tema": "Ferramentas",
+          "titulo": "Trocar uma palavra muda o resultado de um detector de textos de IA",
+          "texto": "O Pangram, programa que diz se um texto foi escrito por IA, deu respostas opostas para o mesmo texto. Com a palavra \"Claude\", o resultado foi 100% IA. Com \"Chrome\" no lugar, passou a 100% humano, e apagar uma única vírgula também mudou o resultado. O teste foi feito por uma pessoa na rede X, não por um laboratório. O presidente do Pangram, Max Spero, disse que há melhorias em andamento.",
+          "muda": "Se você avalia trabalhos de alunos, candidatos ou fornecedores, não use a nota de um detector como prova. Converse com a pessoa e peça rascunhos ou o histórico de versões do documento. Se o seu texto for acusado por engano, esse mesmo histórico ajuda a mostrar como você o escreveu.",
+          "fontes": [
+            {
+              "nome": "The Decoder, o teste",
+              "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+              "data": "2026-12-31"
+            },
+            {
+              "nome": "The Decoder, outros testes do Pangram",
+              "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+              "data": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-codex-codigo-enviado",
+          "nivel": "dev",
+          "tema": "Segurança",
+          "titulo": "Codex enviava código à OpenAI mesmo com a coleta de dados desligada",
+          "texto": "Uma falha fez o Codex, no aplicativo do ChatGPT para computador, enviar à OpenAI as alterações de código ainda sem commit, mesmo com a opção de análise de uso desligada. Iam junto arquivos novos fora do .gitignore, e em testes chaves fictícias chegaram completas. Thibault Sottiaux, da OpenAI, confirmou o erro na quinta-feira (31). Segundo Sottiaux, o envio foi desativado, os dados não foram usados para treino de quem recusou essa opção e seriam apagados no mesmo dia. A falha existia desde junho.",
+          "muda": "Se você abriu projetos Git no aplicativo desde junho, liste as senhas e chaves que estavam em arquivos sem commit ou fora do .gitignore. Troque essas chaves e revogue as antigas no provedor, porque a OpenAI diz que não consegue informar o que recebeu de cada pessoa. Depois, coloque .env, *.pem e *.key no .gitignore. Segundo os testes publicados, o Codex usado direto no terminal não foi afetado.",
+          "fontes": [
+            {
+              "nome": "GitHub, relato da falha",
+              "url": "https://github.com/openai/codex/issues/71902"
+            },
+            {
+              "nome": "CASRAI",
+              "url": "https://casrai.org/news/chatgpt-app-sent-code-changes-openai-analytics-off-bug-since-june-2026",
+              "data": "2026-12-31"
+            },
+            {
+              "nome": "Gridinsoft",
+              "url": "https://blog.gridinsoft.com/codex-sent-code-analytics-off/",
+              "data": "2026-12-31"
+            },
+            {
+              "nome": "Sulat",
+              "url": "https://news.sulat.com/2027/01/01/codex-app-git-diffs/",
+              "data": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-qwen-image-3-5",
+          "nivel": "dev",
+          "tema": "Imagens",
+          "titulo": "Qwen-Image-3.5 promete editar a mesma imagem 100 vezes sem estragar o resto",
+          "texto": "A Alibaba lançou na quarta-feira (30) o Qwen-Image-3.5, modelo que cria e edita imagens. A empresa diz que ele mantém intactas as partes que você não pediu para mudar por mais de 100 edições seguidas, mas ainda não encontramos testes independentes. Ele aceita até 10 imagens de referência e gera PNG com fundo transparente. Na região internacional, cada imagem gerada custa US$ 0,012 em 1K ou US$ 0,024 em 2K, e cada imagem de entrada em 1K custa US$ 0,008.",
+          "para_quem": "Para quem desenvolve ferramentas de loja virtual, anúncios ou design e precisa fazer vários ajustes na mesma imagem.",
+          "como_usar": "O acesso é por API, no QwenCloud ou no Alibaba Cloud Model Studio, e os pesos não foram liberados. Ligue o parâmetro consistent_edit, que vem desativado e não funciona junto com o force_rgba, do fundo transparente. Comece com uma sequência curta de edições, compare com a imagem original e teste textos em português antes de usar com clientes.",
+          "fontes": [
+            {
+              "nome": "Alibaba Cloud, documentação (em inglês)",
+              "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-3-5"
+            },
+            {
+              "nome": "The Decoder",
+              "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+              "data": "2026-12-30"
+            },
+            {
+              "nome": "Unite.AI",
+              "url": "https://www.unite.ai/alibabas-qwen-image-3-5-targets-consistency-beyond-100-edits/",
+              "data": "2026-12-30"
+            }
+          ]
+        }
+      ]
+    },
     {
       "data": "2026-12-30",
       "publicar_em": "2026-12-30T12:00:00Z",
